@@ -1,0 +1,12 @@
+{
+  "total_raw": 223,
+  "dup_title": 129,
+  "no_date": 0,
+  "too_old": 82,
+  "gate1_fail": 2,
+  "gate2_fail": 1,
+  "passed": 9,
+  "gate2_samples": [
+    "Veolia Environnement SA (VVDH.F) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}
