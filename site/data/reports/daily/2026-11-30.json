@@ -1,0 +1,240 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:05:44.555323Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mueller-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mueller Water Products: Residential Weakness And Municipal Spending Warrant A Hold (Rating Downgrade) - Seeking Alpha",
+      "companies": [
+        "mueller"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0EtWDdBdmQxeXloaHBYcHhDMUliWjEtTHhaSWtTN2dzWEItUVFVanJ4TzlJZlhnYWtvTlZFVlBrQnpOVjNkOF9LZ1pYeGdrZmFpVmtCLVhLd1lnVnNSNVNDTlZNS3l0UHlBX1BtSHZwS3Z3ak0yd1doZVZ3TU1qOGFaQnVkaUFzcXNNRlVOZElxZExDcWxjX3N0VVM2NDYta3dOQ3JGN2pCSFlQU1lRb0daRGxJdVVBZ2Y1SFdDbjAyVFJfMnlZanBXTDlHWU9xdlh2ZXkyLVI?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Northern Ireland’s landfill waste falls by two-thirds as recycling stays flat - Circular Online",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2ZtNjFrM1NIRHlaMUdaWDN5eEZWQ25OYmxfeUdkMktSLV8zR1F3OHhsMDNneHg5ZXJZVldxaTRjWEFkTHI1SFNjS1ItZUF1Vm5IdEk4S1RUWl9GcnJCY3pody10OTIwTkIyWDZsSUZ4VnV0Tl85cVlNZHp6Y1NuMFNET0VVOGJ2U1NHdnpHeERmT2JrNWhCVTNTV3RfOUxFSEFWSm5QNDdHMWZOWnc2LTd4T0lBdw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dividend Quality Screen Highlights SMITH (A.O.) CORP (NYSE:AOS) for Income Investors - ChartMill",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdVBXOVp6NkxGOHJwVllwSVRMSEtFN2ppWHV6RG15ZTRsbDBBbEYwazF0dm5mUko5YklCS2Q2c2haUTJsbnp0UTcyNTU0cTZpMEFVRldHNGR4VzJkaGhPbWNJQ2ROWm1HbzE3ZWJOYVFUeTlXb09CVnBZOUFiV2dzVDAzU0hQeUlUWHlmSlFUZGpsSUphVEJHb0xJaVBMVWR5VjZXRG00ekk1QjZWZHhSRThnYmxrOGVxMUM1aUdWeUFsMHQtNFFF?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "essential-2026-11-30-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Top utilities stocks in November: Fervo Energy, PG&E, Essential Utilities (XLU:NYSEARCA) - Seeking Alpha",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaTZuT2VWZTVLb1FBMnNlQ1FtcTNkaGlzOUxxeVJBUFgwTHNCNS1Ea1U5ZlNkZ2dmc05QLW5QTVVyQTlUSzBkazJuUlNqUHVqdmN4Y3AwcVlKT2pxb3lWLXBhT3NLYTdYUG9pOUxjblJyOTByS29FMXRMMExnOHFZY3NJcUl2NlVnNV9nNi16bm9zQ0xvZHFJMTR4VkNFSWxyRlRmbWVqaElQSUU?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "american_water-2026-11-30-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Water Works describes Butler wastewater sale as step for future financial needs while stock edges lower - Traders Union",
+      "companies": [
+        "american_water"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "wastewater_treatment",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjVVeENWWHFYRVNkQzFVQS1Vck5Fc0MyQS1Hb3B6MW1zVUhNTlVWcFpaT3hkNkpTVjhqYzFNcTQ2R2FyT2c0UkRiMi1rV01SY1hFcmVKSTlUc0JZWTgwVi16ZFoteGotMzR2dDh4ald3SGRpZ19kWUlmMFRsWlFmRG0wTFBxYjdfZjVhZ3J3VQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    },
+    "wastewater_treatment": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "semiconductor_ultrapure_water": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 2
+      },
+      {
+        "id": "american_water",
+        "count": 2
+      },
+      {
+        "id": "mueller",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 11
+      },
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "wastewater_treatment",
+        "count": 3
+      },
+      {
+        "id": "semiconductor_ultrapure_water",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 227,
+    "dup_title": 123,
+    "too_old": 88,
+    "gate1_blocked": 0,
+    "gate2_blocked": 0,
+    "passed": 16,
+    "pass_rate": "15.4%",
+    "gate2_block_rate": "0.0%",
+    "gate2_samples": [],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為必要公用、美國水務、穆勒相關動態：「Mueller Water Products: Residential Weakness And Municipa...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Mueller Water Products: Residential Weakness And Municipal Spending Warrant A...（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Northern Ireland’s landfill waste falls by two-thirds as recycling stays flat...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "廢水處理話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

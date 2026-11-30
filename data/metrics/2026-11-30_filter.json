@@ -1,0 +1,10 @@
+{
+  "total_raw": 227,
+  "dup_title": 123,
+  "no_date": 0,
+  "too_old": 88,
+  "gate1_fail": 0,
+  "gate2_fail": 0,
+  "passed": 16,
+  "gate2_samples": []
+}
