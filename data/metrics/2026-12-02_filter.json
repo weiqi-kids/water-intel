@@ -1,0 +1,12 @@
+{
+  "total_raw": 207,
+  "dup_title": 102,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 2,
+  "gate2_fail": 1,
+  "passed": 28,
+  "gate2_samples": [
+    "Energy Recovery, Inc. (ERII) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
