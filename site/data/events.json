@@ -1,5 +1,403 @@
 [
   {
+    "id": "unknown-2026-12-03-001",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Father and Son Help Power Kwinana Operations - ACCIONA | Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjJuN0tIVktlSld5NHVoblhTdlFTdGJ3c1BITENTZW8xRzBYLWdVVE5aQTA5cUVrWWtZTDRjcVd0blh6SWNjbl9sTGd0NTNWVW5KaUlXcmFWUWROS2Q4bXItaUJwZ24zdDhYcFhDTX",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjJuN0tIVktlSld5NHVoblhTdlFTdGJ3c1BITENTZW8xRzBYLWdVVE5aQTA5cUVrWWtZTDRjcVd0blh6SWNjbl9sTGd0NTNWVW5KaUlXcmFWUWROS2Q4bXItaUJwZ24zdDhYcFhDTXJFZWV0Yl8yRXJObVJCQjBWUm42NUUtSXRMU2k1bQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-002",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Integrating technology into waste treatment. - Vietnam.vn",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUEQ3SDVUaHRXZDBoN3R5bTVsRmhMVWNZZl96N1dSb25oMVhkaFp6M1VhcFdXQ0dpRUN3WGVTZUZOVWExaWtQbERvMjd1MmtnWHFTUmRuaVpUbkE4ZFBwSXR3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUEQ3SDVUaHRXZDBoN3R5bTVsRmhMVWNZZl96N1dSb25oMVhkaFp6M1VhcFdXQ0dpRUN3WGVTZUZOVWExaWtQbERvMjd1MmtnWHFTUmRuaVpUbkE4ZFBwSXR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-03-003",
+    "date": "2026-12-03",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "smart_water"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Launches Taiwan Solvent Regeneration Facility With SCI Pharmtech - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVGSEVFY2VjdjYzT2tCR0VnOVlzWE85Z0djck1DNFNNLWtmRWl5UG9Ia1V4ZzFaXzRHMk0tX0dkb21tT1lmdjdDUVl3YnNMbjVRUmZHNlFtMjhPSHdmb2VLTTI3ZUlyM194dUpOcj",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVGSEVFY2VjdjYzT2tCR0VnOVlzWE85Z0djck1DNFNNLWtmRWl5UG9Ia1V4ZzFaXzRHMk0tX0dkb21tT1lmdjdDUVl3YnNMbjVRUmZHNlFtMjhPSHdmb2VLTTI3ZUlyM194dUpOcjNYbWZ2TEt4UDMtUkl1dkJIOG1jYS0tZWtucXpaMHVjVTlTc1FTZ0VFamFBZ3pjUlJiMVZHSzRGbDZ3WkNLWmgwaU5zbElrQzdUamI0bXNZdXI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-03-004",
+    "date": "2026-12-03",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement Unveils Flagship Solvent Regeneration Facility in Taiwan - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5lQ1k4a0MwRU9WSTNhbktSZFVmbFJxQjI1X0dVNE8tVWZacVhUUVJZTWFGeW04Qld3UUV5cHVwbW56cFRxb2xhX2NSRmFOYTk4dkQ4Z2hUeUJIY3U3LU5QMXlfOGN6T0JFV1B5bn",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5lQ1k4a0MwRU9WSTNhbktSZFVmbFJxQjI1X0dVNE8tVWZacVhUUVJZTWFGeW04Qld3UUV5cHVwbW56cFRxb2xhX2NSRmFOYTk4dkQ4Z2hUeUJIY3U3LU5QMXlfOGN6T0JFV1B5bnJoQlEtbGlDdmpaRnpLaFM1MU5fTjYwWHZaSnNuOG01OVJMbkZ1TVNCOEx1cTZSYzBxZXpkZkplRmh3X3V6SEY4WjhYUDRfbWtUZzhWbGx6a2ZDTlhLRmlDNWhn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mueller-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "mueller"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "When stock units vested, 479 shares were withheld for taxes from Mueller Water Products (MWA) CIO Davies. - Stock Titan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHZLU01uVFJLTkFoTmRmcmlWT2dSeXI1bUcxeWJVdEV4RTNmaDlIZ2RKTW5Xbnd6a2Q2WTR5UmtrdjJhdDhGSlJUNUgtVU4xODNMRzNaY0s1ei1NUHdFVkt6UExWTG5ma2hadDVZdW",
+    "sources": [
+      {
+        "name": "mueller",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHZLU01uVFJLTkFoTmRmcmlWT2dSeXI1bUcxeWJVdEV4RTNmaDlIZ2RKTW5Xbnd6a2Q2WTR5UmtrdjJhdDhGSlJUNUgtVU4xODNMRzNaY0s1ei1NUHdFVkt6UExWTG5ma2hadDVZdWlZV2lDM3hnWWk4M2ZFLXpmWXF6eldGSWlYVXZkZ0ljdTJuY0pDRUJadVQ0dVVVeFNRa3RxakN6ZlhPUXE1LXRjMGRXRmJGU3lSajdj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mueller-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [
+      "mueller"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "When stock restrictions lapsed, Mueller Water Products (MWA) CEO McAndrew had 2,187 shares withheld for taxes. - Stock Titan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejN4N3JxLU9KWW1weE4yS2pDTWVDVUpYSkd3c2NWdURTQ0huNWFMdVVONTRLc1l0RmFxNTNGRzJpdGlXSmlXMGdtUGVhd1ZoQzBwdjNrYkQ3Z2tPbUduLWZlV21Dbzg3Q3cwcEZjOF",
+    "sources": [
+      {
+        "name": "mueller",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejN4N3JxLU9KWW1weE4yS2pDTWVDVUpYSkd3c2NWdURTQ0huNWFMdVVONTRLc1l0RmFxNTNGRzJpdGlXSmlXMGdtUGVhd1ZoQzBwdjNrYkQ3Z2tPbUduLWZlV21Dbzg3Q3cwcEZjOFdndHlHamlXM0tMbzNwTGdqMGxYY0d4eFIwRXRZdU1WY0oyeDF6S2NEdkNPdjNLOUluX09PaTZKUHF6UWpOZXk3dkRZUno4QWxEalNB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "desalination",
+      "industry_general",
+      "regulation"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery PX technology selected for high-recovery Caspian Sea desalination plant - Filtration and Separation",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxIWUE5dWdEUW1KQXVnRmFFQUxYT0xhOWJFWnF4a2pZR2hJMTdWaDJfbGZsdGtCWnp5ZzVDaU9BSlFpeDU0RXJjM2NoZW1DaWFLYnpJU0JIYTE5UC1tcFlDOEc4NGVscWdJdTVPcV",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkxIWUE5dWdEUW1KQXVnRmFFQUxYT0xhOWJFWnF4a2pZR2hJMTdWaDJfbGZsdGtCWnp5ZzVDaU9BSlFpeDU0RXJjM2NoZW1DaWFLYnpJU0JIYTE5UC1tcFlDOEc4NGVscWdJdTVPcVdCMFRZdzV6cjlua0FzVjRqeTluTUcyMzBRZDdoY0lvVXRXZ0NjYkVPWmZXS3B4UDk1WmRiV2tkYVpPWjlUejdZZ3oyZjRTSHN2MTV6eHgtVzBEZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "SPGI: AI, private markets and structural demand support growth; energy recovery is targeted for 2027 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxPMGtSVlljam9pXzdWZGlzOEVGczZkbW5Mc0ZHMWppVjd1dFJ1WXZLdGo2S3hlcG1KUG1VM0VSZGhwV1JkLXpQVEpUajJ2YkN0TDJDYm9lYWdHN19QOVpSMV9kbU9wNk5waWp0ZXplaX",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMGtSVlljam9pXzdWZGlzOEVGczZkbW5Mc0ZHMWppVjd1dFJ1WXZLdGo2S3hlcG1KUG1VM0VSZGhwV1JkLXpQVEpUajJ2YkN0TDJDYm9lYWdHN19QOVpSMV9kbU9wNk5waWp0ZXplaXlqTG8tN0FoZGJLWkpQZnVybF9PTGZBaHR1bXAySVdiS0U5aWtfR01CSFpPZkFnSW9DaEZYUTR3UThEMUc2MXRjaTRhRWJIdFo0X2lkcm1FVTZJSzdjZ3ZtMGwyTFdRbk5SaWo3ZWc4dGR4LWEzUWtaNzRENEdjWXIzbG9FWnRCYXJCV2UxWmF6OWNFZlQxaXczd2xZTF80ZEt3MkxwWHF2Ny1R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "KERS Energy Recovery announces major expansion, new facilities and key industry appointment - Heating and Ventilating",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFlwTG5zZ0FRUVNYeTJOOTI4ZklWTFNjaHAtTGprQUVKY2J5b0dpQnFudTVxblJsX3BsNHZNN21saGctTmR0VHFMdHBjdjJmcWdmVTczOWZxRXBkMmw4Q2FudEo3RXZxcV9sRThJMV",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFlwTG5zZ0FRUVNYeTJOOTI4ZklWTFNjaHAtTGprQUVKY2J5b0dpQnFudTVxblJsX3BsNHZNN21saGctTmR0VHFMdHBjdjJmcWdmVTczOWZxRXBkMmw4Q2FudEo3RXZxcV9sRThJMVZzSzM5UjgxS2RGOGw4UlRHRG5XZUZYdEY5WFV0ejJ1bHpCNTA5cU5BbEU4MnRVMV9uNWxYcXFscUgxYU9yMTRqVzZMZU9sc2lXTWg2WVlZYmhUdzlBQnU0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Water Has Become as Important as Oil in AI Boom, Veolia CEO Says - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3Exd0V1dnF6b1I5emVuNDFfV05CNWk4YnpCeHFkZ1oyVjZXVGNiVm12Sjc5RE1uakcwdzZucGphNG8zQzYyZGt3VW14X3pIMDZ2WXRMNUtwc2Z2VTcxLUJybFlFWF85RG1wR0k5Rm",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3Exd0V1dnF6b1I5emVuNDFfV05CNWk4YnpCeHFkZ1oyVjZXVGNiVm12Sjc5RE1uakcwdzZucGphNG8zQzYyZGt3VW14X3pIMDZ2WXRMNUtwc2Z2VTcxLUJybFlFWF85RG1wR0k5Rmt1S0MyWFJQa1g5MUZ0TDBzOGFWOHVCMjRfSFhDRlVLZW92R2hHcjByUk5QWGFQRVdQbmE5VUxsbzF3NTJVa2FtNUJ6X1Y?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-02-007",
+    "date": "2026-12-02",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia CEO Says Water Rivals Oil as AI Data Centers Strain Supplies - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1OSTkyZ0U1dHlOeTdMV2hvdTJON1RtN3NpN0pkX0FXb214endSTjVtMk4yZ0JaQlN1UDV2a3FXS3lsQloweDhyenEzbkVvUE9nenFLYkNUeWtpTi1xOUZZNjRvdWRER0RKSmlxWnlVUE",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OSTkyZ0U1dHlOeTdMV2hvdTJON1RtN3NpN0pkX0FXb214endSTjVtMk4yZ0JaQlN1UDV2a3FXS3lsQloweDhyenEzbkVvUE9nenFLYkNUeWtpTi1xOUZZNjRvdWRER0RKSmlxWnlVUE5xNE5zdHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-02-008",
+    "date": "2026-12-02",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Veolia to acquire 90% stake in Chinese membrane maker N-Tech - ChemEngOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEg5RXExaW9DMWFMTzZlbWJWaFVtTy1QRXUwWkpUN0F1Y2RCZU0zYnRxcExBY1BUR25hTWRiWm1hbEJjNFB5UzNISGI4NU16Rmp6c0UyNW01MjZDaE9sZzJFSmU2Q3BpWVVmYVVwMz",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEg5RXExaW9DMWFMTzZlbWJWaFVtTy1QRXUwWkpUN0F1Y2RCZU0zYnRxcExBY1BUR25hTWRiWm1hbEJjNFB5UzNISGI4NU16Rmp6c0UyNW01MjZDaE9sZzJFSmU2Q3BpWVVmYVVwMzhmamFsaXk1X3JtN051bUxPUEFCa3hZQ3RQeWtZbXVPbVllaDRu?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-009",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith redefines shower experience with new CAE Series | Business World Philippines - newspaper - Magzter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDBacTdfcE13RWlZTmw3Y0g5RkxqQzJsRTVPaU5VaFlVemgzRzVyT0FRTjdxQnRleUVIUHQ3S09zV29DZ2owdkx4c3BGa1k5V0RZUE9zSkIwSFMyZV9jdm1taEtYT1ZzaEdOS1hLdX",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDBacTdfcE13RWlZTmw3Y0g5RkxqQzJsRTVPaU5VaFlVemgzRzVyT0FRTjdxQnRleUVIUHQ3S09zV29DZ2owdkx4c3BGa1k5V0RZUE9zSkIwSFMyZV9jdm1taEtYT1ZzaEdOS1hLdXlYbkR4d2pYRkk1bTJJWWJOZFgwSWFIRGNoUUExMG9iTVZqVjJEOXI1NTVnYUpld0ZsN3REYzJabUN2ZE9tenh3ZDdzUTNpT2dPbXRHVkI3TlhpN0JG?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-02-010",
+    "date": "2026-12-02",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities: Valuation Isn't Attractive After The Rally (Rating Downgrade) (WTRG) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1B1NFoyUXJJM3V0ckRLV1BUaFVTMEhaRDBHZXc4TkdJRkE2VC1HTHhLc1ctY3F0RFRBTHJ3RGx2MnFnbjZKZ2k0YVZ2SmZmVjJ4aWxFZ3VqMkhPdUU2TGhWV0ZFUGdpMDFJU0ZsYn",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1B1NFoyUXJJM3V0ckRLV1BUaFVTMEhaRDBHZXc4TkdJRkE2VC1HTHhLc1ctY3F0RFRBTHJ3RGx2MnFnbjZKZ2k0YVZ2SmZmVjJ4aWxFZ3VqMkhPdUU2TGhWV0ZFUGdpMDFJU0ZsYnlMX3YzYUU2LVJicnBseFJLQnpfUGtPSzU3RzlfdldpOWh6YnVCNnA3UDlHREQ5aEZ3WFdwSWpXX01TSzdoYnRqYVR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-02-011",
+    "date": "2026-12-02",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities: The Merger Is Close, But The Upside Looks Limited (NYSE:WTRG) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0o3eXFuMVR1YXNHTWVUSFduRXlCSk5FRXgtTlk5ajVnLUdTUXFkZXBjOGU3VElFVjVRZ1hlY3lwX1N0a3BzTEl5c2VqWHhZSk1fTFpFYzNTbjR5YkFYdktSOFJDcFlCOVltNEpsUD",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0o3eXFuMVR1YXNHTWVUSFduRXlCSk5FRXgtTlk5ajVnLUdTUXFkZXBjOGU3VElFVjVRZ1hlY3lwX1N0a3BzTEl5c2VqWHhZSk1fTFpFYzNTbjR5YkFYdktSOFJDcFlCOVltNEpsUDEzdzh1bVBDSDhPb0FuMUxZQTRZMlU0VlJST1haczE1VXpTcFZ0VWk0OHF5cElvT0dETG05LXBkaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-02-012",
+    "date": "2026-12-02",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works (AWK) Stock Looks Fully Valued As Its 3 Year Gain Continues - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUJxNnV5N2NXbENUSEtlRVZzUkFYQzlxaTJqemM4cENVQXRqdmVBRFRFcTVJUnB2Skc5SWRrbkc4enlwc2NmLUV4SXhzZkktUmZfcmp2dUxmTVpDWXFJU0N3b0h4SmdmUVUxNFFpam",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUJxNnV5N2NXbENUSEtlRVZzUkFYQzlxaTJqemM4cENVQXRqdmVBRFRFcTVJUnB2Skc5SWRrbkc4enlwc2NmLUV4SXhzZkktUmZfcmp2dUxmTVpDWXFJU0N3b0h4SmdmUVUxNFFpamREXzJ0eGV0MHhGUktheF93TVFpX2psWW9iZUlCc2N2UEp0UzlJbkRxZkRpUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-02-013",
+    "date": "2026-12-02",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Is American Water Works Company (AWK) Signaling With These Infrastructure Moves? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQi1tbmVaY3RFZlBPdzRXZjJBR3ZVMTBJMEFhcFNReFdhanNrU1FTeU85TGpocndBY2szM0RXckpjU1RkT1hrekZiMEk0Z2VlenRJQUxsZGlWaHVXWnpxOTlmSVJ3WXF0UEZtY3p1TV",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQi1tbmVaY3RFZlBPdzRXZjJBR3ZVMTBJMEFhcFNReFdhanNrU1FTeU85TGpocndBY2szM0RXckpjU1RkT1hrekZiMEk0Z2VlenRJQUxsZGlWaHVXWnpxOTlmSVJ3WXF0UEZtY3p1TVZETWljUmRfVDFyWURkamwyRnhKRUJjeUxDc1VfTEktdGFUQjh4MFFsS2Z3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-02-014",
+    "date": "2026-12-02",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "capex"
+    ],
+    "impact": "neutral",
+    "title": "AWK's Unit Gets Rate Hike Nod to Support Infrastructure Investments - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGxaalpRX1NJWkh3OTJsNWRRR2h3ZmZ5bndOcGc2d0RJR3lnMl84S21RWTBGQkZBMlUzVEllc2w1cjNncjhOODcxUUVTc28wZEtYTUtOWUJaWmpUeDEzRTRaMVc4eHU3T0dKeEVsNk",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGxaalpRX1NJWkh3OTJsNWRRR2h3ZmZ5bndOcGc2d0RJR3lnMl84S21RWTBGQkZBMlUzVEllc2w1cjNncjhOODcxUUVTc28wZEtYTUtOWUJaWmpUeDEzRTRaMVc4eHU3T0dKeEVsNkl2ZWpkOG9XRlhGQ1ZJeWRIMjZLdjlGUWt0Wm4xUmlRZ25ZUFY5ZjU5bmdJTnVIWVYtNFNoWGM3bnBaM1hhSm1wLUpJaTRwcHNKamxiSjctU1Q?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-02-015",
+    "date": "2026-12-02",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Company (AWK) Could Be 7% Overvalued On Seaside Water Project News - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOM1V6TnVvV1JVSjZSZmtIZGREYkdjZ3dGeHhzZ290cnFWM2dPdFZnYmNWclo4dVBzQndhdEtKWnFpSGMtUmhZRGZia012T1RnZk56UnV6b1FzVm90VWJCSHVuWW9Qa3dRWmJWVVFEb3",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1V6TnVvV1JVSjZSZmtIZGREYkdjZ3dGeHhzZ290cnFWM2dPdFZnYmNWclo4dVBzQndhdEtKWnFpSGMtUmhZRGZia012T1RnZk56UnV6b1FzVm90VWJCSHVuWW9Qa3dRWmJWVVFEb3ZIaDFtMHN2LWNNdGhIUXhXVEVVeXpnZ2gwLV9leVN3eWF5VVZaNmlLMVgxM0gtQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-02-016",
+    "date": "2026-12-02",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Co Inc (AWC.DU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQR2IxLXZlRUxucVk4eldnaVJpU2N6c2dqaG5lb2wxUVcxZldvTGNPTnVKLWEwOXZ3ZUxHaXo2UnRVYTFSV3RNQVJJcTVhSzR3NXdHOGtxQVlIOHYtY19aLTZjbnA?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQR2IxLXZlRUxucVk4eldnaVJpU2N6c2dqaG5lb2wxUVcxZldvTGNPTnVKLWEwOXZ3ZUxHaXo2UnRVYTFSV3RNQVJJcTVhSzR3NXdHOGtxQVlIOHYtY19aLTZjbnA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "energy_recovery-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [
@@ -434,6 +832,65 @@
     ]
   },
   {
+    "id": "energy_recovery-2026-12-01-023",
+    "date": "2026-12-01",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Are Options Traders Betting on a Big Move in Energy Recovery Stock? - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVJhaHg0UXoxWm5yRU0xeS0zR2lrUk9EUU5FQzUyWDc1OWd2UjRLYUhkMC1MU2VuaS14YTZVTFBLcWxsMjdsOU02NW9BM0hZMElnSHMzSjk4NkZrZEExN0d6VVo0d1pxa3dWalhhdH",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVJhaHg0UXoxWm5yRU0xeS0zR2lrUk9EUU5FQzUyWDc1OWd2UjRLYUhkMC1MU2VuaS14YTZVTFBLcWxsMjdsOU02NW9BM0hZMElnSHMzSjk4NkZrZEExN0d6VVo0d1pxa3dWalhhdHg5aEk4R3NiYzZRRDdERDBJa1V1ZHI4ZXRzYlVKR1RvaVh5OF8ySDZOelJGZTdKcDNPbXdwZGdlbTI3N0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-01-024",
+    "date": "2026-12-01",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Amends 8-K on Illinois Rate Order - kalkine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW9sNzBQUy14Xy1OUS1aR2x4WmxucTNxNnkxWGtrMFUyVE5FZU9Ha1V1QVItYTdEdWh6SzlLUFgxdkVuZHVUS1lOelVlUVNjbGpOc2ZocnRxWXBRUDc1M0lHMjAtX0FZUFU1VnJ3Nn",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW9sNzBQUy14Xy1OUS1aR2x4WmxucTNxNnkxWGtrMFUyVE5FZU9Ha1V1QVItYTdEdWh6SzlLUFgxdkVuZHVUS1lOelVlUVNjbGpOc2ZocnRxWXBRUDc1M0lHMjAtX0FZUFU1VnJ3NnZrTFBmOEZvQzF3UlJFbjhtX3JmVzVMTm1QMWRic1FwbVV2UVpMNlhkQg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-01-025",
+    "date": "2026-12-01",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works(AWK) Stock Price Today | Quotes & News - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxOeUFJNFBjR291NG1tVEQtR29sYVNITWhfMmVBc214OTA0bkNNOVlTMVQxeG1COEdvR1JyYWVPVGg1dGlTZk9ha3BTMDMxa3RXclhGdFN5M0k3ZUpSUTNjblBGY3F3NFNlcWJIVDdMVz",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOeUFJNFBjR291NG1tVEQtR29sYVNITWhfMmVBc214OTA0bkNNOVlTMVQxeG1COEdvR1JyYWVPVGg1dGlTZk9ha3BTMDMxa3RXclhGdFN5M0k3ZUpSUTNjblBGY3F3NFNlcWJIVDdMVzJiRXBEZm9PbnVua0dDakFhS2NqRXJPaTFUdDZGRS1DdGxpTjFMbFhVS043cVF2V2FqUmx3Zzhja2M3c09KbXRRdjNwZ256NHRoSnE4SUlXa3lSdzdfc25TUXBwZ0JuRlNoV1NMbVJmeWdGZnR5c0FlUTRYZERqZTdodlY3VHZfYlQ4TWlCWTdYNjlEOHVKaC1BSm1JeE1Ealg0V1lUYkFTZWFjRE05NHV3aTQ4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "mueller-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -772,6 +1229,47 @@
     ]
   },
   {
+    "id": "energy_recovery-2026-11-30-018",
+    "date": "2026-11-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery Devices Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDZ2amYyQTE1UmctTEd5bWdiV25fTWNIeXVtOFRrU3pvY0NHUGFFcjhoSnppU2FWS2J3S0FBdW9Pb1g1cjhVMTN3WEtMa05ieDQ0Qk1pWF9MWE5Eek1lUXNKNTN4UnVncm1PckxKaW",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDZ2amYyQTE1UmctTEd5bWdiV25fTWNIeXVtOFRrU3pvY0NHUGFFcjhoSnppU2FWS2J3S0FBdW9Pb1g1cjhVMTN3WEtMa05ieDQ0Qk1pWF9MWE5Eek1lUXNKNTN4UnVncm1PckxKaWdubkt3bFQ5R2R2Sm5SaU1JZHEwbTc4V3lRdWw1Rk1jbGVhVnZBQnBRdVY4UGZBZEtpUFhxVmxmXzN0T25yY1Nv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-11-30-019",
+    "date": "2026-11-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery Devices Market in Italy: Size, Trends and Forecast to 2035 - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDhMYUN3TDJYMjBtYURzRzZLeHJBM0JCYktoYmhzU0pFX3NzT3NQUXhmcW5lazZfLVMzeC01ZUU1SFNwdW04dG85OG1sakY2MG1rWl94NU5XWmh1QWhtQ2ZIWm5TcTM0eHl3dFc3Z3",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDhMYUN3TDJYMjBtYURzRzZLeHJBM0JCYktoYmhzU0pFX3NzT3NQUXhmcW5lazZfLVMzeC01ZUU1SFNwdW04dG85OG1sakY2MG1rWl94NU5XWmh1QWhtQ2ZIWm5TcTM0eHl3dFc3Z3YxREtSVXV1UThuTFYwTHh4M0g2SE1GRDkyTkNGbmtfV1dOX1pweU96TWxZc2REWjF2eXhkTWY0MnAxNUZ0amNv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [],
@@ -917,6 +1415,24 @@
       {
         "name": "energy_recovery",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcXc2R2dKMkdqSGgtcG50RHFxakdOclpoOFplOXV1UlVqQThycDZSeExSWWp1ZGpDeEw1bUxsM3ZRX0JLZXhuclpDdHdaSWlnMzNWV01SUnRBbmwxeXk5SlBodEZBaVZXSHZHcTUxZXczR2VKdkhUSXRnaTJQNDFYcjRRX2pYcVMwUWl1UzlMZU9FS0o3UW5Gb2V2UVQ5N3N2QnBFRmtmUW93YXhtODQ0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-009",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkVzRoOHRXb3I5Y0psWHYzM2k5cGVHaElwZmo5bzVTQ1R5d2ZsOE5rQUxyUEgtOXRGZUhJVXNrNjZlM1NjaUhWdll6T3pGenBZQllkSk5kVHE?oc=5\" target=\"_blank\">3 French",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkVzRoOHRXb3I5Y0psWHYzM2k5cGVHaElwZmo5bzVTQ1R5d2ZsOE5rQUxyUEgtOXRGZUhJVXNrNjZlM1NjaUhWdll6T3pGenBZQllkSk5kVHE?oc=5",
         "type": "rss"
       }
     ]
@@ -1273,6 +1789,24 @@
       {
         "name": "mueller",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USlQ2QmVLNGhSWFl3WmZ1Q191MGlBMzRtSWx4YXRJT3lKSVZjYk9RU2pRTXV0R0VFR3M4UzYtM21qX0trSjFMMWltRkxhN0ZQdlFIWDJZTVV0UjQ0d2p1aWJ5bVI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-009",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "What Are Wall Street Analysts' Target Price for A. O. Smith Stock? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGtRRDFUazd4LTRjY29SZGFKeF80elUzLVBDOE91NFhpNFBURlBpOWJnY1JhZm9vNmszVUQ2MGc4NGkycC1vczEyTnhlT0tQNWFUMHU2ajlTWkZnaENtcVJMZXUxR0ducktiS1VlbW",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGtRRDFUazd4LTRjY29SZGFKeF80elUzLVBDOE91NFhpNFBURlBpOWJnY1JhZm9vNmszVUQ2MGc4NGkycC1vczEyTnhlT0tQNWFUMHU2ajlTWkZnaENtcVJMZXUxR0ducktiS1VlbWtfVUZ1Y3ZDYm1SVVFxUVowX2hVZzZ3cXMxakN1Znp0TGVzRVNMWDFNYW1BSE1wbGs?oc=5",
         "type": "rss"
       }
     ]

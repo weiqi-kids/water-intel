@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:03:00.433977Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-03-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Father and Son Help Power Kwinana Operations - ACCIONA | Australia",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjJuN0tIVktlSld5NHVoblhTdlFTdGJ3c1BITENTZW8xRzBYLWdVVE5aQTA5cUVrWWtZTDRjcVd0blh6SWNjbl9sTGd0NTNWVW5KaUlXcmFWUWROS2Q4bXItaUJwZ24zdDhYcFhDTXJFZWV0Yl8yRXJObVJCQjBWUm42NUUtSXRMU2k1bQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-03-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Integrating technology into waste treatment. - Vietnam.vn",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUEQ3SDVUaHRXZDBoN3R5bTVsRmhMVWNZZl96N1dSb25oMVhkaFp6M1VhcFdXQ0dpRUN3WGVTZUZOVWExaWtQbERvMjd1MmtnWHFTUmRuaVpUbkE4ZFBwSXR3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "veolia-2026-12-03-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Veolia Environnement Unveils Flagship Solvent Regeneration Facility in Taiwan - www.marketscreener.com",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5lQ1k4a0MwRU9WSTNhbktSZFVmbFJxQjI1X0dVNE8tVWZacVhUUVJZTWFGeW04Qld3UUV5cHVwbW56cFRxb2xhX2NSRmFOYTk4dkQ4Z2hUeUJIY3U3LU5QMXlfOGN6T0JFV1B5bnJoQlEtbGlDdmpaRnpLaFM1MU5fTjYwWHZaSnNuOG01OVJMbkZ1TVNCOEx1cTZSYzBxZXpkZkplRmh3X3V6SEY4WjhYUDRfbWtUZzhWbGx6a2ZDTlhLRmlDNWhn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "veolia-2026-12-03-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Veolia Launches Taiwan Solvent Regeneration Facility With SCI Pharmtech - TipRanks",
+      "companies": [
+        "veolia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "smart_water"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVGSEVFY2VjdjYzT2tCR0VnOVlzWE85Z0djck1DNFNNLWtmRWl5UG9Ia1V4ZzFaXzRHMk0tX0dkb21tT1lmdjdDUVl3YnNMbjVRUmZHNlFtMjhPSHdmb2VLTTI3ZUlyM194dUpOcjNYbWZ2TEt4UDMtUkl1dkJIOG1jYS0tZWtucXpaMHVjVTlTc1FTZ0VFamFBZ3pjUlJiMVZHSzRGbDZ3WkNLWmgwaU5zbElrQzdUamI0bXNZdXI?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "smart_water": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "veolia",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "smart_water",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 221,
+    "dup_title": 112,
+    "too_old": 78,
+    "gate1_blocked": 3,
+    "gate2_blocked": 1,
+    "passed": 27,
+    "pass_rate": "24.8%",
+    "gate2_block_rate": "0.9%",
+    "gate2_samples": [
+      "Energy Recovery, Inc. (ERII) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為威立雅相關動態：「Father and Son Help Power Kwinana Operations - ACCIONA | ...」。主要關注主題為財報、智慧水務，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Father and Son Help Power Kwinana Operations - ACCIONA | Australia（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Integrating technology into waste treatment. - Vietnam.vn（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
