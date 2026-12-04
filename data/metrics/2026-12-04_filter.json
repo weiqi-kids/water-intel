@@ -1,0 +1,14 @@
+{
+  "total_raw": 210,
+  "dup_title": 126,
+  "no_date": 0,
+  "too_old": 55,
+  "gate1_fail": 4,
+  "gate2_fail": 3,
+  "passed": 22,
+  "gate2_samples": [
+    "Energy Recovery (Nasdaq:ERII) - Stock Analysis - Simply Wall St",
+    "Veolia Environnement SA (VVD.MU) stock price, news, quote and history - Yahoo Finance UK",
+    "Veolia Environnement SA (VVD.MU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
