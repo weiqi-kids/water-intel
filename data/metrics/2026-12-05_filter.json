@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 146,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 4,
+  "gate2_fail": 7,
+  "passed": 16,
+  "gate2_samples": [
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+    "Veolia Environnement SA (VVD.MU) stock price, news, quote and history - Yahoo Finance UK",
+    "Veolia Environnement SA (VVD.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Pentair plc (PNR) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
