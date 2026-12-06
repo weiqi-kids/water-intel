@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:56:34.413277Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mueller-2026-12-06-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 4 Mueller Water Products: Scott P. Floyd (EVP & Chief Commercial Officer) For: 30 November - Investing.com UK",
+      "companies": [
+        "mueller"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDRlc1IyX0taNFlwQ0t5QW5kdlFmQlNPWC1WOF9Ddk1aR2wxQWxnbWFWZFJlUkhpWkt1ZjA1UGhKdjNmU0ozZ0JXcTJKcnVXYzN4MExmYmh0NjRRX0R0ZEJBMEtUVjZ3Sk52RldtRDZBSUdydUNsZ2tmRVpoOXZDLXJDcXd5b1g5MFE4X0RhSFFzT3BWYUJQZWVxYnFxUk5hUjE3U2lKZU56YXZaT3B0UVRoTmZoQVlvNXA5alBuem93WkRHWjFKQ3Z1VENXUHhadTRTbUZWMDZwS0tsX09DUDhwN1M?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mueller",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 149,
+    "too_old": 69,
+    "gate1_blocked": 5,
+    "gate2_blocked": 6,
+    "passed": 11,
+    "pass_rate": "12.1%",
+    "gate2_block_rate": "6.6%",
+    "gate2_samples": [
+      "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+      "Veolia Environnement SA (VVD.MU) stock price, news, quote and history - Yahoo Finance UK",
+      "Veolia Environnement SA (VVD.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Pentair plc (PNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "AOS - A.O. Smith Corp Dilution - Finviz"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為穆勒相關動態：「Form 4 Mueller Water Products: Scott P. Floyd (EVP & Chie...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Form 4 Mueller Water Products: Scott P. Floyd (EVP & Chief Commercial Officer...（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "穆勒為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

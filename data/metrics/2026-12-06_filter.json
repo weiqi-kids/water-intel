@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 5,
+  "gate2_fail": 6,
+  "passed": 11,
+  "gate2_samples": [
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+    "Veolia Environnement SA (VVD.MU) stock price, news, quote and history - Yahoo Finance UK",
+    "Veolia Environnement SA (VVD.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Pentair plc (PNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "AOS - A.O. Smith Corp Dilution - Finviz"
+  ]
+}
