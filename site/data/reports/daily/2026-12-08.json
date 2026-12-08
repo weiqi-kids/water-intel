@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:11:48.114945Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "energy_recovery-2026-12-08-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Energy Recovery Ventilators Market To 2035: Building Code Tightening Supports Expansion - News and Statistics - IndexBox",
+      "companies": [
+        "energy_recovery"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVXRuWlQ3VmxDUVhmR29qLW9KakhEVklpaDFwbXNWcE9fZkRoTGJERm1QUWdGMndaZTFPZmd4ejNueEtXNEhaVURZR1VxYzI5Ml9hSkN6UWtMVy1Td2JTUHNUWDA2dTI5ZDA3d2ZXN2pLSHJEX2lHTWxzaHdzc2ZDQk1acHMtQUU1RzZ3NVpidjc2X2JLdEgxZUpva09iU3dxYVgyMUdJNTFKS2tOUGxDQU9Od2JtQjlORHM2UjJhdWVDaHAzbjBYYkU4dHdNb20t?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ao_smith-2026-12-08-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Stifel maintains A.O. Smith at Hold, raises price target to $67 from $64 - TradingView",
+      "companies": [
+        "ao_smith"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2Y4ZTNMd0lJT1lqUkJlT0pVYzRGVW5STVF0S3N5c2UxRW9tZGRtWHpQd0NKd21tbnE3SWNhbWJTOGNZZDVJRFlIeGFNZ3BEa2FJdG9kaTFKN19UYVphTGZqc2s4bG1PRDkyYTExSTJRQVAyZ1drY2d0UGxEak9tN2oxZzVlSllpUFZESlY3TEtHTE1jZDNNaHFYR2VFa3AxLTU0ZmIwaWp4eU9KM3R6c084WmlNaDJ6ZWhNbHNZS19YVUlPdk94MFlR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "kurita-2026-12-08-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Kurita Water Industries (TSE:6370) Stock May Look Reasonable On Cash Flow - Yahoo Finance Singapore",
+      "companies": [
+        "kurita"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHBJcU05NkRkYkx6cWtKV3B2YWZ2ZUxXdU53TWZpR3NoWXdha0NxUDlYcjNJaUlyRU9DQ2VjRW5FcFpEdGd6dFdUWXNEdkFESVJraV9MVTRicWJPZzkxZFY3QUZpVTFYb0wwRnZRazgzeWxybVZRX2daeHcyanM4LVNXV2RzU3ZW?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-08-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "涉及產能"
+      ],
+      "title": "Tahoe City Public Utility District celebrates historic year of infrastructure investment - SierraSun.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmZuNWFqWGhSbHBVeGd0S1Y5OHlsZkk1cDJNOG5zRTUxU2laU3NVc0hlMVVwSG8yQVpXZXE4ZFd6QlNPbVc4SGVKUEltYTZ0cHdGY0YxTmNxSDBnZncyVGEwNmx5b1JfVnlmZE0takxYaDhSQkpBdC1zdTVsMXFubmpTMVN6VkRFN2VmYXh4R1doMktaWDNpdGgwNkdFeGlyaE44OTVqQW1mbGh5d2FQek5uMTZweGZQeDRheA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "energy_recovery-2026-12-08-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sharc International Systems Inc. Posts Gains as Attention Shifts to Wastewater Energy Recovery Technology - kalkine.ca",
+      "companies": [
+        "energy_recovery"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "wastewater_treatment",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmdlRFdoWkZqSGJJeTYxUlFZSmpESU9vaW9TSkVvVU5LTzlKNHhhcVNiblJOWVhYclZUbnQteGJval9iUUpDYWFhZjl6SmlXSkZIME9fTHB2dmoxS2FaWHFqMEZwMmlXMW4zWjR3S2VldWVmb2NFR1AwdUsyYk9LV1Vfb1RUeWRYczM0cl8yajBCNkVUanl1cUUxWTVNVGdyVGlXUVpLV0tLYWlYdWZ1VGUtcHdJVVprZnNWMDV0aFRaekpacjJjNHZKY2RVZXVxNlFnSkNaWQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "wastewater_treatment": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "energy_recovery",
+        "count": 2
+      },
+      {
+        "id": "veolia",
+        "count": 1
+      },
+      {
+        "id": "ao_smith",
+        "count": 1
+      },
+      {
+        "id": "kurita",
+        "count": 1
+      },
+      {
+        "id": "american_water",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "wastewater_treatment",
+        "count": 1
+      },
+      {
+        "id": "capex",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 151,
+    "too_old": 67,
+    "gate1_blocked": 6,
+    "gate2_blocked": 5,
+    "passed": 11,
+    "pass_rate": "12.4%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+      "Veolia Environnement SA (VVD.SG) Seasonal returns chart - Yahoo Finance UK",
+      "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+      "AOS - A.O. Smith Corp Dilution - Finviz",
+      "Watts Named to Newsweek’s America’s Most Responsible Companies 2027 List"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為ERII、威立雅、史密斯相關動態：「Energy Recovery Ventilators Market To 2035: Building Code...」。主要關注主題為水資源產業通用、財報、廢水處理，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Energy Recovery Ventilators Market To 2035: Building Code Tightening Supports...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Stifel maintains A.O. Smith at Hold, raises price target to $67 from $64 - Tr...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "廢水處理話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

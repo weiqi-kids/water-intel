@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 151,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 6,
+  "gate2_fail": 5,
+  "passed": 11,
+  "gate2_samples": [
+    "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+    "Veolia Environnement SA (VVD.SG) Seasonal returns chart - Yahoo Finance UK",
+    "FTSE Veolia Environnement Index (SSVIE.FGI) Seasonal returns chart - Yahoo Finance - Yahoo Finance S",
+    "AOS - A.O. Smith Corp Dilution - Finviz",
+    "Watts Named to Newsweek’s America’s Most Responsible Companies 2027 List"
+  ]
+}
