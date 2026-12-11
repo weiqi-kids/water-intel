@@ -1,0 +1,15 @@
+{
+  "total_raw": 220,
+  "dup_title": 127,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 4,
+  "gate2_fail": 4,
+  "passed": 18,
+  "gate2_samples": [
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "About A.O. Smith (Stove Tokenized Stock) - Coinbase",
+    "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+    "Watts Named to Newsweek’s America’s Most Responsible Companies 2027 List"
+  ]
+}

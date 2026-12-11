@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:22:01.570709Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-11-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "10 Clean Tech Companies to Know - Built In",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HRzhoVF9tVy16ampNcWFVeldsY1I2c055Q1d0OW40bGtkdF9ia0JwZnQ1ak5tME8zZTRobHpqdVUwbS1ueFowRF9KWEx0VlczRXpSRUplTmtGQ3MwbHkzQXUxUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 220,
+    "dup_title": 127,
+    "too_old": 67,
+    "gate1_blocked": 4,
+    "gate2_blocked": 4,
+    "passed": 18,
+    "pass_rate": "19.4%",
+    "gate2_block_rate": "4.3%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "About A.O. Smith (Stove Tokenized Stock) - Coinbase",
+      "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+      "Watts Named to Newsweek’s America’s Most Responsible Companies 2027 List"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為財報相關動態：「10 Clean Tech Companies to Know - Built In」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "10 Clean Tech Companies to Know - Built In（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
