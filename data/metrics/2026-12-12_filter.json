@@ -1,15 +1,16 @@
 {
-  "total_raw": 199,
-  "dup_title": 115,
+  "total_raw": 439,
+  "dup_title": 261,
   "no_date": 0,
-  "too_old": 65,
-  "gate1_fail": 3,
-  "gate2_fail": 4,
-  "passed": 12,
+  "too_old": 136,
+  "gate1_fail": 5,
+  "gate2_fail": 11,
+  "passed": 26,
   "gate2_samples": [
     "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "Pentair Plc (PNR) Stock Price and Data - Business Insider",
     "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
-    "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo"
+    "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+    "F1 energy recovery system - RACER - Racing News"
   ]
 }

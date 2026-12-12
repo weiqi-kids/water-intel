@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:21:05.003739Z",
+  "generated_at": "2026-12-12T23:55:15.245664Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,15 +18,15 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "earnings": {
-      "this_week": 19,
+      "this_week": 21,
       "last_week": 23,
-      "week_over_week_change": "-17%",
+      "week_over_week_change": "-9%",
       "sentiment_this_week": 0.05
     },
     "industry_general": {
-      "this_week": 20,
+      "this_week": 22,
       "last_week": 23,
-      "week_over_week_change": "-13%",
+      "week_over_week_change": "-4%",
       "sentiment_this_week": 0.02
     },
     "capex": {
@@ -60,7 +60,7 @@
       "rank": 1
     },
     "american_water": {
-      "event_count": 3,
+      "event_count": 4,
       "sentiment_avg": 0.0,
       "rank": 2
     },
@@ -88,9 +88,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 62,
+        "this": 76,
         "last": 137,
-        "change_pct": -54.7
+        "change_pct": -44.5
       }
     }
   },
@@ -102,7 +102,7 @@
     },
     {
       "date": "2026-12-07",
-      "event_count": 19,
+      "event_count": 20,
       "sentiment_avg": 0.0
     },
     {
@@ -112,27 +112,27 @@
     },
     {
       "date": "2026-12-09",
-      "event_count": 12,
-      "sentiment_avg": 0.08
+      "event_count": 14,
+      "sentiment_avg": 0.07
     },
     {
       "date": "2026-12-10",
-      "event_count": 8,
-      "sentiment_avg": -0.12
+      "event_count": 9,
+      "sentiment_avg": -0.11
     },
     {
       "date": "2026-12-11",
-      "event_count": 9,
-      "sentiment_avg": 0.06
+      "event_count": 17,
+      "sentiment_avg": 0.03
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
+      "event_count": 2,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 62 則事件，重點為「Guernsey Water accelerates investment with £9m ...」。事件量較上週減少，市場進入觀望階段。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 76 則事件，重點為「Guernsey Water accelerates investment with £9m ...」。事件量較上週減少，市場進入觀望階段。",
     "watchlist": [
       {
         "company": "必要公用",
@@ -140,7 +140,7 @@
       },
       {
         "company": "美國水務",
-        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

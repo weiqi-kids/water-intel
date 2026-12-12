@@ -1,47 +1,132 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:21:04.890570Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:55:15.116397Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-12-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Adapt Commercial Water Heater Honored with Two Awards - Supply House Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWNLd0d0TWx2QUhmekFacnIybzVIN3NHRHFlTWZ5bUhXNHFZWndUSl9JaHZsY1lhQzhmU18zMHFMY25JcFdMSFRyYjE3ZGxsZTZUN0QwMXBmT3puRHJJUlVpd3NqQ1F0b1dKSU93WkJpRnc0d3dWcUltLXJaQVV1cUFzTEtVVGc2NjQ3RjFTVUwxR2d6VUI5MnVR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "american_water-2026-12-12-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Many Shares of American Water Works or American States Water Pay $1,000 a Month in Dividends? - TIKR.com",
+      "companies": [
+        "american_water"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSld6cjd2LWV4WkZmVS05eVU3WFhxOG1WaThnYUpSQU5HbXRvVmpJMHZNMGNnelVBenpla0FfT3RXcVBRVGZQRXppZF8yQnJjN1YzWTQ1SFNPbmV5NVNLSVV5V0VDN1NmRG9tcUFJM21aZnVibEl6THVpR3BCQktySldhbFQ0TzBMNXdkSVd6R3VCZEV4M3ZwWk5GLWVXVmk3VnlENXFOZFdieEl1RUNwUmpyRmJULThaMDlWRXVXVUE0aGNhUXZKQVZNSS1UZFNCSTZ1V1VWTnptdHpUS2FIX1oyNGFRcTdpMUQ2RlRkSGNFYTRtZjZYWjVqMmdPQQ?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 2,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 2,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "american_water",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 199,
-    "dup_title": 115,
-    "too_old": 65,
-    "gate1_blocked": 3,
-    "gate2_blocked": 4,
-    "passed": 12,
-    "pass_rate": "14.3%",
-    "gate2_block_rate": "4.8%",
+    "total_raw": 439,
+    "dup_title": 261,
+    "too_old": 136,
+    "gate1_blocked": 5,
+    "gate2_blocked": 11,
+    "passed": 26,
+    "pass_rate": "14.6%",
+    "gate2_block_rate": "6.2%",
     "gate2_samples": [
       "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "Pentair Plc (PNR) Stock Price and Data - Business Insider",
       "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo"
+      "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+      "F1 energy recovery system - RACER - Racing News"
     ],
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 2 則事件，焦點為美國水務相關動態：「Adapt Commercial Water Heater Honored with Two Awards - S...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Adapt Commercial Water Heater Honored with Two Awards - Supply House Times（財報、水資源產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "How Many Shares of American Water Works or American States Water Pay $1,000 a...（財報、水資源產業通用）",
+        "level": "yellow"
       }
     ]
   },
