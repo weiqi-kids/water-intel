@@ -18,6 +18,164 @@
     ]
   },
   {
+    "id": "veolia-2026-12-11-002",
+    "date": "2026-12-11",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Veolia breaks ground on $63-million water project in New Jersey - ChemEngOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnlINVIwOGhkcl8yRHRDMUNmclRNQ1g3OXdJTDI3RVJNZUVPS25rem5ORE44SHNBZUJaczdfbFdKYjdZbWVDR2ZWekFrYV9sVHZSWWFOeFk3ZzRJYUVQMEl5blUtZGpsdnB0MTduN0",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnlINVIwOGhkcl8yRHRDMUNmclRNQ1g3OXdJTDI3RVJNZUVPS25rem5ORE44SHNBZUJaczdfbFdKYjdZbWVDR2ZWekFrYV9sVHZSWWFOeFk3ZzRJYUVQMEl5blUtZGpsdnB0MTduN0FvTkJtV3hZV1NpWFhGS3dtY2ZMRkRaZWZoQW44TkVjbndRUll5bHR4NA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-11-003",
+    "date": "2026-12-11",
+    "companies": [
+      "essential",
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Many Shares of Essential Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGlyUjctSjdud2xFNmxCZmdzVlFsZTAzN0stci1GclZkUlJDN05EQWFGVmVRRm1uOEhPT2psZ080UG9OYUltX2dhR1JkbGZKclB2ZE4ybUx1b3FfV3AzNTdZTjVfbWJIQlJmOXE1Nk",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGlyUjctSjdud2xFNmxCZmdzVlFsZTAzN0stci1GclZkUlJDN05EQWFGVmVRRm1uOEhPT2psZ080UG9OYUltX2dhR1JkbGZKclB2ZE4ybUx1b3FfV3AzNTdZTjVfbWJIQlJmOXE1NkVVT1dmTVNrbC1xMENUcjItcWwzYXRjNl9wSW1pU3VaZ2x4OEJtbEd0dlhhQlBXeENoUGVQZzZDcjB2eUd6UWdHS1FENDhTS01KQm11dHA3TE5XYlp0R2J3c3pkU1RGU0tqZWZXbnNocw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-11-004",
+    "date": "2026-12-11",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works (NYSE:AWK) Sets New 1-Year High - Still a Buy? - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTFpVmZTbGVOZ0tLalJaZEpDclU4R3E4NDFEcTVwTlR6Sm01TnBORGlfZ3ZSNV9LYXBNUXJDVllfczEtMzlydlotUHRzdVpmLVdNelVFMzBNenJ6bUJ4Ym1aanpFUmlHcnJub0h1VD",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTFpVmZTbGVOZ0tLalJaZEpDclU4R3E4NDFEcTVwTlR6Sm01TnBORGlfZ3ZSNV9LYXBNUXJDVllfczEtMzlydlotUHRzdVpmLVdNelVFMzBNenJ6bUJ4Ym1aanpFUmlHcnJub0h1VDRoWWJrN3EwR3UxcmpOeERzOS1pclhhc2Q3OGY0V2MyUFZ4bl9pcXpqUDNneW1ueU1kVFZSa2VrZkNESlBSSGN4R3llaC1XVzBXUmhvOGhJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-005",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bonita Springs isn't all wet about its drinking water as it takes top prize for taste - WGCU",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTQwMklrdll0ZTMyVzVDOHJWVWZ3Wi1DTXgweG84VDIxSGMzakRfck9xaXVSWk83dGN6aU5VQ3k4RXozYUR3Qk9TSDhTb0lXaFhWZE9wWWJFNUw1N2xCVjRwUkpjQVk2bVlEcnRheG",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTQwMklrdll0ZTMyVzVDOHJWVWZ3Wi1DTXgweG84VDIxSGMzakRfck9xaXVSWk83dGN6aU5VQ3k4RXozYUR3Qk9TSDhTb0lXaFhWZE9wWWJFNUw1N2xCVjRwUkpjQVk2bVlEcnRheGpxVEd3cGJlcHgtMFJiX29SUkpLOGpOUHNnNWIzMWxDdGNWblhNZ0J3MkZ5bENEUngwbk9adEdpbGhkWjFjMDB5RmRVdUstZUliLVZKRVpWQ19NVUtsd1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-006",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Want $3,650 In Passive Income? Invest $50,000 In Each of These 3 Water Utility Stocks - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlVoN1ZPb2xRcDI4ZlhKMl9nUUx3alRQN2dURURScVA5a1lJMDd6Z1VGNk5ZSDJ6R19maWYzX3VvakIwTDljeWR3c0lpVGNIbmhuUUNuNTl3OHZqbHBTSmtmSTg2Smx2Y3BQWW5VRU",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlVoN1ZPb2xRcDI4ZlhKMl9nUUx3alRQN2dURURScVA5a1lJMDd6Z1VGNk5ZSDJ6R19maWYzX3VvakIwTDljeWR3c0lpVGNIbmhuUUNuNTl3OHZqbHBTSmtmSTg2Smx2Y3BQWW5VRUVFbUsyTkg2THA4TzluMmNWa25XemgtV3JZcjNIaG9malJldUZPVXhwMHRRNUlwdGpRUFdKa1hLWlRBXzZaSUNiYWFra1BSeTVNUkpTVXFmTFZyUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-11-007",
+    "date": "2026-12-11",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works stock hits 52-week high at 159.68 USD - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2xKSHZQZktUMWU4YXBRdU1hRDc0RnM5VF96Q2pnS0t6by1kZ3NnUWFaMVZ1ZE9NdHBBcXRacTAtUENaNjhobmJqTW1MLXgxMlUydWxrdEJYUUZ0ZF9RdTMyMDZkbWJpZHFQVTlXWT",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2xKSHZQZktUMWU4YXBRdU1hRDc0RnM5VF96Q2pnS0t6by1kZ3NnUWFaMVZ1ZE9NdHBBcXRacTAtUENaNjhobmJqTW1MLXgxMlUydWxrdEJYUUZ0ZF9RdTMyMDZkbWJpZHFQVTlXWTlxcmRkT0VlMVJ2dmNUVWFCaVg3WUZFbjlMTjZJOG9Gc1RZeU1DcUh2eUQ4LThzenVPZ3A1NDRqRk5xX2RMQlFYSGktN3d6S1Rf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-008",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Pennsylvania American Water Expands Debt Forgiveness Program to Help Customers Reduce Past-Due Balances - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQYm4yY2V2Y3Vlb0x4WEZUMjluQmRZTmg3dm15ZHFFcGFiX3FhMjZhbUJ2aDU4aTkzRDMzdHRJZHhvOHJNRG5tM2JrNVUxenpnSlNvNmF5ZzhBd0tOcEdSNlpzRFdNVmdwNXlaRXBaV0",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYm4yY2V2Y3Vlb0x4WEZUMjluQmRZTmg3dm15ZHFFcGFiX3FhMjZhbUJ2aDU4aTkzRDMzdHRJZHhvOHJNRG5tM2JrNVUxenpnSlNvNmF5ZzhBd0tOcEdSNlpzRFdNVmdwNXlaRXBaV05Fb25qWHhINEZPYnlqVVJyWEFOQWM0ZVJYTzI2YUd0ZUZIS014X3ZkbkwwOXhaM3A1QVNOd1ljRDRHYmhmbU5iZC1YX0YtNzlMWjJIRnZR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-009",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "California American Water Wins Monterey Brine Permit Approval - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnVxc0RTYy1WS0l2NFR0SDFqMTZCOE4wa2NFdXJaLUE1bHhZYV8xOE5ORDVSNVVCYTFYZEhUVjhCQzYtWGpYcUVwYXZGXzQ1VmE2Vm9KLUc3NTJVU3ZrVDFSdU5SMzV2LTU4ZnNHYm",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnVxc0RTYy1WS0l2NFR0SDFqMTZCOE4wa2NFdXJaLUE1bHhZYV8xOE5ORDVSNVVCYTFYZEhUVjhCQzYtWGpYcUVwYXZGXzQ1VmE2Vm9KLUc3NTJVU3ZrVDFSdU5SMzV2LTU4ZnNHYmFLdkUwYzNiOGUtN2xjb1JUVWZkTDZ3M0Q4NThNLWMydHZWbXZ0RDZ1ZWdvdVVxLUpDQXRWSi1yc05sSlVCMTgwcGdpY0Y?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "veolia-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [
@@ -130,6 +288,46 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85T180QzlEYnM0ZWpEU1BmRGQxdHdpTkhBRmFSaWliTW9oYTQyZW0zUVVidU9KdHV1ZkxZS0tvQW9SSHRWQzJkNGNiN1AzN3Jy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ao_smith-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [
+      "ao_smith"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "AOS - A.O. Smith Corp Forecast, Target Price - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2TWt4YlNvQUpEOFRZTi1qbFRiLXBScU12UVJHZ0txVnV2NEw2cXcydzh3cktyd3Yya0c1N2stWXJqeE1Cb01Mam9pNkJiMjM1OFpySVlwNA?oc=5\" target=\"_blank\">AOS - A.O",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2TWt4YlNvQUpEOFRZTi1qbFRiLXBScU12UVJHZ0txVnV2NEw2cXcydzh3cktyd3Yya0c1N2stWXJqeE1Cb01Mam9pNkJiMjM1OFpySVlwNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kurita-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [
+      "kurita"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kurita Water Industries Ltd (KWI.HM) recent insider transactions - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9iLTlBcm9FWUJRNXc1TWZ6MWJxNUpUTHR1UlV4b093QWJNRGFDN0VZOXFGSE0tYlJ6SGtjX0R3aWltOUhvLW0yNjNuZ0FPUnQ5NHRaRlFpeS11NTdHRFJxUUZHYmJaN2NUa2JoMlI3aG",
+    "sources": [
+      {
+        "name": "kurita",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iLTlBcm9FWUJRNXc1TWZ6MWJxNUpUTHR1UlV4b093QWJNRGFDN0VZOXFGSE0tYlJ6SGtjX0R3aWltOUhvLW0yNjNuZ0FPUnQ5NHRaRlFpeS11NTdHRFJxUUZHYmJaN2NUa2JoMlI3aGc?oc=5",
         "type": "rss"
       }
     ]
@@ -346,6 +544,26 @@
       {
         "name": "google_news_water_utility",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGFSOS1rQ3BaRkt3bXN6ZXNQMEc4emJzSVVVbjZQMHRxYjdlSEFMYllEaXB4RVRjNWZ1bWxVX3poMEs2V3gtRnktUTdpcHdrMHZuX2YwazdlNTBnVW1zWGVSMTl1NnhXYmVhbng5TTV2VGlPaC1idHhSQUItT3RGVFktcG9hSHZzUlR3Mnlzb3RmT0pLVTEyZlowSU9RM200VDVNWXBzWTRWdmphTjJQUg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kurita-2026-12-09-012",
+    "date": "2026-12-09",
+    "companies": [
+      "kurita"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kurita Water Industries Ltd (KWI.HM) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSWZ3T2lHSkVra1c1a2FyckVFeGUtOFVndV9ZU19XWWlETXdPc1hKM01PVzIwaUNkVUM3SURkcGpWVmNPSmN5emRGMG5NWXNCLW93amc2ZlB1Rm8?oc=5\" target=\"_blank\">Kuri",
+    "sources": [
+      {
+        "name": "kurita",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSWZ3T2lHSkVra1c1a2FyckVFeGUtOFVndV9ZU19XWWlETXdPc1hKM01PVzIwaUNkVUM3SURkcGpWVmNPSmN5emRGMG5NWXNCLW93amc2ZlB1Rm8?oc=5",
         "type": "rss"
       }
     ]
@@ -870,6 +1088,27 @@
       {
         "name": "google_news_water_utility",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0dLVXlIOGZ3dnlkT1dTdzNZdmNXYktMUy10RFNWZmxwdTZjTHlUaHo4Wnp2Y09sSWpxY1hyWE5qNGZfa2gtelNISkFpY0Jna2VHN3FZWG5NdTJaenlORm1pNXVpcHZ3aVVnX1FKVFRKRThSOWU5amVxb1VGX0Nhb1kzWTA5bFJ2UTJHZUJhZkxCT2dWWXNjaA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-07-019",
+    "date": "2026-12-07",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities or TXNM Energy: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjlrN3ozcGdqb2lNbVF5UUVxNUozenNKdVJlbVBpbnpuS0VkNDd5ckgwSVpJem9IVm9rUmV4U3MyR1dicHFyTnY4ME5HUllWM0ZmMkdqal9Yblk4dVFTREtJUWx5cDJlRzdKeURHNU",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjlrN3ozcGdqb2lNbVF5UUVxNUozenNKdVJlbVBpbnpuS0VkNDd5ckgwSVpJem9IVm9rUmV4U3MyR1dicHFyTnY4ME5HUllWM0ZmMkdqal9Yblk4dVFTREtJUWx5cDJlRzdKeURHNUdDU2U0eFNjZko0NjZCLU12T2dwczlqSEtRQ2VhLTdzT2kwUUI0b1pIQlJNZWVXTnkyaEFHbWtSUTVmQldNUU9FcjNtOVJIb29zWDJjNDJJalUxekhmTC1z?oc=5",
         "type": "rss"
       }
     ]

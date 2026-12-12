@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:21:04.890570Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 199,
+    "dup_title": 115,
+    "too_old": 65,
+    "gate1_blocked": 3,
+    "gate2_blocked": 4,
+    "passed": 12,
+    "pass_rate": "14.3%",
+    "gate2_block_rate": "4.8%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Pentair Plc (PNR) Stock Price and Data - Business Insider",
+      "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
