@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:39:28.978432Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-13-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "3 Dividend Stocks That Make Money Replacing America’s Aging Water Infrastructure - 24/7 Wall St.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3dBaTVhc0FZY3k1SmdDOFd5QW45NUQ3LWFwVUhveEd6S0VzQ1pYeS1LSEc2SkVZN0FLeUk5RzFneDRKVTdwYUROSTVRbDNJR0dJYzROeHFraU5adkptRDVwUm84MVlMLW95Z2JlbWNsYTlXSk9JZ2lmcTMzUzJTQXdRaUNWZkRCU291dFAxT2hNQTg5MmxieTFBZUFWOTRHcUtJOTBCclJPaGhWWGpzZ05aM25vVDdDdzJfeUs4MEs?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-13-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "A. O. Smith redefines shower experience with new CAE series - The Manila Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2luaDNocU4xMld5SjhWaG9laVkzUmdvWjluTXp4cmtBUlA2cnQ3Qmh0NFZHU2w2Y3g5bGFyY0twc1VsVlhKN1RteGNERnFGaFRfRVV3b3BhX1FHTUpNdkM5SmlGNlBCc3E0LVAyS3JDT3ktcFV0bm1IWG9JU29CSmpJXy12Nm40d1ZyMUlBY19fWU84WEFVUDVST1JxZFcxZTlzUjJsTWdDbjVXMm43QkZuc243Z3Nz0gG-AUFVX3lxTE8taGhIcGFYME1rTEJEZHlsLTEzN1I3TjJod3NvXzFNWTc5R3hwS3hvYkVDY3JBVUFEdGJuY1loNkotVEFVanVMVUtxT3JudUxGeGhnQ1lOci1pTHRHZU1qeVBXWmZHaV9nUS1fbDVDMFRXSTNaNG9BbEhtNkdoSEkwUnJYSW1uS0V5a1NEZnNIX3ZYVFN3TC0yd2drWUNhVnNUR3FJdWotSGtrclpSSHRFVW01VmRqSUZsVzV2NUE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "essential-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Essential Utilities executive sells $11,774 in common stock - Investing.com",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMldwSFdUX1otdGc3YktSWDNHc3UxdkpPMEZVTzVxcTRwM3c2Vlh4NEV5cDk1bkRNMnJ3UHlTajNhNDlMcGEzNTczUm5MTWVaM3d0b2VhelI2eGFKeUhUNWRCdV9ZLU83ODNGRy1KdUVHQ0pUbjlHN1RKU052aVB6T1E0OVJWQ2NfSnNGeFJBbjdZWVRjNk84YmZvTzR2LUVoQ3ZadWZIX0xqM1FxQWZsOFBmSEppNllvSG96WGhrdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "essential-2026-12-13-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 144 Essential Utilities For: 13 December By Investing.com - Investing.com Nigeria",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmNtMHJNc3RlQVd4VUlxa0Nid2hwYlpXZXBBRlI3SW1zZ3dtN2NUd256N0pNVTlucm1VajBnaXRJT1Y5MTJKemVzVzl2cy1GNk1CUW9Ua2JldWxMazUyYzVQNEZQcWdudktSMGw1MzlEeGFHcm83T202T1ljSV9HQ3NKUDV1M3VjTHhsbWdJZmg5TTItbzJNV0NQbkU3WFk2LTBpT0l3LU8?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capex": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "capex",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 150,
+    "too_old": 71,
+    "gate1_blocked": 2,
+    "gate2_blocked": 5,
+    "passed": 12,
+    "pass_rate": "13.3%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits - Autosport",
+      "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Pentair Plc (PNR) Stock Price and Data - Business Insider",
+      "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+      "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為必要公用相關動態：「3 Dividend Stocks That Make Money Replacing America’s Agi...」。主要關注主題為財報、水資源產業通用、資本支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "3 Dividend Stocks That Make Money Replacing America’s Aging Water Infrastruct...（財報、資本支出、水資源產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "A. O. Smith redefines shower experience with new CAE series - The Manila Times（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

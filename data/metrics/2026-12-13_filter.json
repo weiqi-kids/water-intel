@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 71,
+  "gate1_fail": 2,
+  "gate2_fail": 5,
+  "passed": 12,
+  "gate2_samples": [
+    "Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits - Autosport",
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Pentair Plc (PNR) Stock Price and Data - Business Insider",
+    "Stifel Maintains A.O. Smith(AOS.US) With Hold Rating, Raises Target Price to $67 - Moomoo",
+    "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+  ]
+}
