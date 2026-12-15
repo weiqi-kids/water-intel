@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "date_range": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T04:50:04.254801Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-09-007",
+      "date": "2026-12-09",
+      "title": "MINNEAPOLIMEDIA NEWS | Minnesota Announces $26.2 Million Investment in Water Infrastructure Across 21 Communities to Replace Lead Pipes, Address PFAS and Modernize Aging Systems - MinneapoliMedia",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 13,
+      "last_week": 22,
+      "week_over_week_change": "-41%",
+      "sentiment_this_week": 0.08
+    },
+    "industry_general": {
+      "this_week": 11,
+      "last_week": 23,
+      "week_over_week_change": "-52%",
+      "sentiment_this_week": 0.04
+    },
+    "capex": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.0
+    },
+    "regulation": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "essential": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "american_water": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "veolia": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 67,
+        "last": 111,
+        "change_pct": -39.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-09",
+      "event_count": 16,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 11,
+      "sentiment_avg": -0.09
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 23,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 9,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 0,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-09 ~ 2026-12-15）共 67 則事件，重點為「MINNEAPOLIMEDIA NEWS | Minnesota Announces $26....」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "必要公用",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

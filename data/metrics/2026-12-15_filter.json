@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 1,
+  "gate2_fail": 7,
+  "passed": 14,
+  "gate2_samples": [
+    "Energy Recovery, Inc. (ERII) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits - Autosport",
+    "Top Energy Recovery (ERII) Competitors 2026 - MarketBeat",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
