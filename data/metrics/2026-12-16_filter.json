@@ -1,11 +1,11 @@
 {
-  "total_raw": 240,
-  "dup_title": 147,
+  "total_raw": 478,
+  "dup_title": 303,
   "no_date": 0,
-  "too_old": 70,
-  "gate1_fail": 1,
-  "gate2_fail": 6,
-  "passed": 16,
+  "too_old": 140,
+  "gate1_fail": 4,
+  "gate2_fail": 11,
+  "passed": 20,
   "gate2_samples": [
     "Energy Recovery (Nasdaq:ERII) - Stock Analysis - Simply Wall St",
     "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",

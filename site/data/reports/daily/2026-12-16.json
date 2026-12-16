@@ -1,29 +1,90 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:37:26.583010Z",
-  "top_events": [],
+  "generated_at": "2026-12-16T18:48:08.120502Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "kurita-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Kurita Water Industries Ltd. (6370N.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "companies": [
+        "kurita"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DYXhPR1paRkZrUW1XMVJseno3bVd6aHZYN3QxRUYtT3p0Q3k5RktLR04yc1FQSEpKU3lCbWpjOHgwUnJRSkdMaUJKcGVRdS0yeUdqZnNab1VPVlQ5NVh2QngxMGlNdWc?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 1,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 1,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "kurita",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 240,
-    "dup_title": 147,
-    "too_old": 70,
-    "gate1_blocked": 1,
-    "gate2_blocked": 6,
-    "passed": 16,
-    "pass_rate": "17.2%",
-    "gate2_block_rate": "6.5%",
+    "total_raw": 478,
+    "dup_title": 303,
+    "too_old": 140,
+    "gate1_blocked": 4,
+    "gate2_blocked": 11,
+    "passed": 20,
+    "pass_rate": "11.4%",
+    "gate2_block_rate": "6.3%",
     "gate2_samples": [
       "Energy Recovery (Nasdaq:ERII) - Stock Analysis - Simply Wall St",
       "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
@@ -34,14 +95,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-16 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 1 則事件，焦點為栗田相關動態：「Kurita Water Industries Ltd. (6370N.MX) Stock Price, News...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Kurita Water Industries Ltd. (6370N.MX) Stock Price, News, Quote & History - ...（財報、水資源產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "栗田為今日主要關注企業。",
         "level": "green"
       }
     ]

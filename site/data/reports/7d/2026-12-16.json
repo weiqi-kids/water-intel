@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:37:26.869439Z",
+  "generated_at": "2026-12-16T18:48:08.227160Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,15 +18,15 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "earnings": {
-      "this_week": 7,
+      "this_week": 8,
       "last_week": 28,
-      "week_over_week_change": "-75%",
+      "week_over_week_change": "-71%",
       "sentiment_this_week": 0.0
     },
     "industry_general": {
-      "this_week": 5,
+      "this_week": 6,
       "last_week": 29,
-      "week_over_week_change": "-83%",
+      "week_over_week_change": "-79%",
       "sentiment_this_week": 0.0
     },
     "capex": {
@@ -46,14 +46,19 @@
       "event_count": 2,
       "sentiment_avg": 0.0,
       "rank": 1
+    },
+    "kurita": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 67,
+        "this": 71,
         "last": 108,
-        "change_pct": -38.0
+        "change_pct": -34.3
       }
     }
   },
@@ -80,22 +85,22 @@
     },
     {
       "date": "2026-12-14",
-      "event_count": 10,
-      "sentiment_avg": 0.05
+      "event_count": 12,
+      "sentiment_avg": 0.04
     },
     {
       "date": "2026-12-15",
-      "event_count": 14,
+      "event_count": 15,
       "sentiment_avg": 0.07
     },
     {
       "date": "2026-12-16",
-      "event_count": 0,
+      "event_count": 1,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 67 則事件，重點為「3 Dividend Stocks That Make Money Replacing Ame...」。事件量較上週減少，市場進入觀望階段。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 71 則事件，重點為「3 Dividend Stocks That Make Money Replacing Ame...」。事件量較上週減少，市場進入觀望階段。",
     "watchlist": [
       {
         "company": "美國水務",
