@@ -1,92 +1,92 @@
 {
   "mueller": {
     "earliest": "2025-07-18",
-    "latest": "2026-12-14",
-    "count": 351,
+    "latest": "2026-12-15",
+    "count": 352,
     "history_complete": true
   },
   "energy_recovery": {
     "earliest": "2008-07-02",
-    "latest": "2026-12-14",
-    "count": 4641,
+    "latest": "2026-12-15",
+    "count": 4642,
     "history_complete": true
   },
   "xylem": {
     "earliest": "2011-10-13",
-    "latest": "2026-12-14",
-    "count": 3813,
+    "latest": "2026-12-15",
+    "count": 3814,
     "history_complete": true
   },
   "veolia": {
     "earliest": "2000-07-20",
-    "latest": "2026-12-14",
-    "count": 6782,
+    "latest": "2026-12-15",
+    "count": 6783,
     "history_complete": true
   },
   "pentair": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6777,
+    "latest": "2026-12-15",
+    "count": 6778,
     "history_complete": true
   },
   "ao_smith": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6777,
+    "latest": "2026-12-15",
+    "count": 6778,
     "history_complete": true
   },
   "danaher": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6777,
+    "latest": "2026-12-15",
+    "count": 6778,
     "history_complete": true
   },
   "watts": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "badger": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6777,
+    "latest": "2026-12-15",
+    "count": 6778,
     "history_complete": true
   },
   "kurita": {
     "earliest": "2001-01-01",
-    "latest": "2026-12-15",
-    "count": 6463,
+    "latest": "2026-12-16",
+    "count": 6464,
     "history_complete": true
   },
   "zhongyu": {
     "earliest": "2000-01-05",
-    "latest": "2026-12-15",
-    "count": 6700,
+    "latest": "2026-12-16",
+    "count": 6701,
     "history_complete": true
   },
   "essential": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6777,
+    "latest": "2026-12-15",
+    "count": 6778,
     "history_complete": true
   },
   "american_water": {
     "earliest": "2008-04-23",
-    "latest": "2026-12-14",
-    "count": 4690,
+    "latest": "2026-12-15",
+    "count": 4691,
     "history_complete": true
   },
   "etf_pho": {
     "earliest": "2005-12-06",
-    "latest": "2026-12-14",
-    "count": 5287,
+    "latest": "2026-12-15",
+    "count": 5288,
     "history_complete": true
   },
   "etf_cgw": {
     "earliest": "2007-05-14",
-    "latest": "2026-12-14",
-    "count": 4929,
+    "latest": "2026-12-15",
+    "count": 4930,
     "history_complete": true
   }
 }

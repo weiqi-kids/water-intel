@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 147,
+  "no_date": 0,
+  "too_old": 70,
+  "gate1_fail": 1,
+  "gate2_fail": 6,
+  "passed": 16,
+  "gate2_samples": [
+    "Energy Recovery (Nasdaq:ERII) - Stock Analysis - Simply Wall St",
+    "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
+    "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "Pentair Plc (PNR) Stock Price and Data - Business Insider"
+  ]
+}

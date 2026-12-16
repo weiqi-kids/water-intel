@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:37:26.583010Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 147,
+    "too_old": 70,
+    "gate1_blocked": 1,
+    "gate2_blocked": 6,
+    "passed": 16,
+    "pass_rate": "17.2%",
+    "gate2_block_rate": "6.5%",
+    "gate2_samples": [
+      "Energy Recovery (Nasdaq:ERII) - Stock Analysis - Simply Wall St",
+      "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
+      "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Pentair Plc (PNR) Stock Price and Data - Business Insider"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-16 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
