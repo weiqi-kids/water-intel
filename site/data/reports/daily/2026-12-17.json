@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:59:29.119876Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "essential-2026-12-17-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Water, Essential Utilities Merger Approved - Briefs Finance",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0FYblE1cURLdnYzTlRvNDdCcTFtVUhkNjdEME0tVE5oOVROc3Z1QVIzekJiSmRjeG03OXZCUUxLOWd3M2p0VDNxTVNGelVjTUFNUDdLaksyY0tsbnpzVkxHTXJWQ3lvYldoMVY1dzdpS2c0TnA5a0xFNXBtb2lSMVNMOVBzZ3hnNUpiblQ5VXZiUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "essential-2026-12-17-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Water and Essential Utilities Secure Fifth Regulatory Approval for Proposed Merger - https://megaproject.com/",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTDBBM282R2VlSGtwY3dwdTZIVzJOS1c4b093eUoySUhxTVhqN2paMkdUeWlTcTh1blNYMHNmcXdWOW1PMDliUFM3eEkzaEk1NGdveWROSG9SbFlEanFMUUx1UWxXV3IxYjV4UTBaeDlTSkJvbXR4VkIxUWl6WU1oZ3VxWEI1aHl0b0pLSzJGRmZ0akJJVEVGTnlKeTlWQ2FKbU9NVHJla3doUTR1ZFJjQlU0c01lYlU3RWRDVDBQUDgtQ3J6Mzcw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "american_water-2026-12-17-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 4 American Water Works Inc For: 17 December By Investing.com - Investing.com Canada",
+      "companies": [
+        "american_water"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzQ3RWdldE1fVGl6RGZlY3FPbzkwdzM4YmY0MTJ0Q0hYTkpPUDNhbGhWZFZxQkVPYXlrenh5U19yUGctbnFwZjJBckV4QWFiRE5IQm9GTWZHcDI3TEg0amhTVE1uUlB2bHU4M3JUZzVjT0ZaWTVzRWpRdVZDSWQyNUxQcVBITW5WX3RGTFl0UjlQVlFTYlB1bk9XeGdiRDM1dmE2YnJmdHowN29F?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "energy_recovery-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Energy Recovery's (ERII) Sell (D) Rating Reiterated at Weiss Ratings - MarketBeat",
+      "companies": [
+        "energy_recovery"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVFnZnJCd2VSSjE4bVlkY29OSGVfV291ZkdpMDlKQWVPRnVJOHdSaWliZXBSODJHV1g3bzNCaTN3ZFl2T2ctenlfMGZaYU5lampTYUR5eHN6WUU2SjJvVTNTX0cycWFfUHhzUXlOZE1OdHpCMDVPUkwwbU42MXJ6dWwzdGdrQTk2U0E4R0w0aTQwVWlIQjNLM2c3c1VFU3QzeHFfY01sRXFIOGo3Rl82aFBJX2hKUTVvbWc5dS1MNnVyMUk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 2
+      },
+      {
+        "id": "energy_recovery",
+        "count": 1
+      },
+      {
+        "id": "american_water",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 236,
+    "dup_title": 141,
+    "too_old": 70,
+    "gate1_blocked": 2,
+    "gate2_blocked": 5,
+    "passed": 18,
+    "pass_rate": "18.9%",
+    "gate2_block_rate": "5.3%",
+    "gate2_samples": [
+      "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Pentair Plc (PNR) Stock Price and Data - Business Insider",
+      "Is A.O. Smith Corp (AOS) a Bargain After 3.9% Drop? GF Value Says Undervalued - GuruFocus",
+      "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為必要公用、ERII、美國水務相關動態：「American Water, Essential Utilities Merger Approved - Bri...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "American Water, Essential Utilities Merger Approved - Briefs Finance（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "American Water and Essential Utilities Secure Fifth Regulatory Approval for P...（財報、水資源產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
