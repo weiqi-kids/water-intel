@@ -1,0 +1,15 @@
+{
+  "total_raw": 220,
+  "dup_title": 133,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 2,
+  "gate2_fail": 4,
+  "passed": 12,
+  "gate2_samples": [
+    "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "Pentair Plc (PNR) Stock Price and Data - Business Insider"
+  ]
+}

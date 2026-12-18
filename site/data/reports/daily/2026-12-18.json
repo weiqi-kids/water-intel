@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:51:23.104203Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "energy_recovery-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "150 million degrees and 90% energy recovery: Helion's David Kirtley on building commercial fusion for AI power - Dealroom",
+      "companies": [
+        "energy_recovery"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHd4YVVCRTFmS3hJdjZQSExsMldoNFJIVWRCR3JIbzdhRlM0YUZmZFd2SW5pdnlvSkdTWlFXb0VFRDZTbzhMcnZQMWI5Z3pTMEE2S2RIUGt5TVlNbnBMXzNDSU9lbm5tLWtJelNVMEFjNzlOUFdBUnNzU28waFVCUndKdWc5dDdKUXZUMmpSZ0VnTjFkUGIyaElfTlI5QlVlRnFsdklXSlFsQkNnZW9vaFE3aEROOTNDa1lKbExrSTJuTHRhbUNxTk5ZR3BMbEMzVGJhTnNDdGt1UQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "energy_recovery",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 220,
+    "dup_title": 133,
+    "too_old": 69,
+    "gate1_blocked": 2,
+    "gate2_blocked": 4,
+    "passed": 12,
+    "pass_rate": "13.8%",
+    "gate2_block_rate": "4.6%",
+    "gate2_samples": [
+      "How the FIA manages track-by-track energy limits to unlock GEN4’s potential - Yahoo Sports",
+      "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Pentair Plc (PNR) Stock Price and Data - Business Insider"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為ERII相關動態：「150 million degrees and 90% energy recovery: Helion's Dav...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "150 million degrees and 90% energy recovery: Helion's David Kirtley on buildi...",
+        "level": "green"
+      },
+      {
+        "text": "ERII為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
