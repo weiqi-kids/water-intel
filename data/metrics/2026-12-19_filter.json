@@ -1,0 +1,14 @@
+{
+  "total_raw": 239,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 73,
+  "gate1_fail": 6,
+  "gate2_fail": 3,
+  "passed": 8,
+  "gate2_samples": [
+    "Energy Recovery, Inc. (ERII) Stock Price and Data - Business Insider",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:59:00.951705Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 239,
+    "dup_title": 149,
+    "too_old": 73,
+    "gate1_blocked": 6,
+    "gate2_blocked": 3,
+    "passed": 8,
+    "pass_rate": "8.9%",
+    "gate2_block_rate": "3.3%",
+    "gate2_samples": [
+      "Energy Recovery, Inc. (ERII) Stock Price and Data - Business Insider",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-19 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
