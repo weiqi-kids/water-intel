@@ -1,5 +1,25 @@
 [
   {
+    "id": "american_water-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Co Inc (AWC.SG) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4TmozOGlId1c5SlZUcF9JNkVFXzFGRjFpak03MFhzYl84bXZDWGpHMTIzSUZiQjlOeURQQUdZWnc2VmdSNW5wbE02STRkbm9xdlV2Nks5NGR2NUQ0WnU3b1JRR3E?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4TmozOGlId1c5SlZUcF9JNkVFXzFGRjFpak03MFhzYl84bXZDWGpHMTIzSUZiQjlOeURQQUdZWnc2VmdSNW5wbE02STRkbm9xdlV2Nks5NGR2NUQ0WnU3b1JRR3E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "energy_recovery-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -106,6 +126,60 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUC1aLUNuTTVnRkVvX1lFRFJIdW85ZWtkTS1tb2hGOWdkWXhOd0Z4RDhXOEZGYUt0YkN0SW4xWnl5TkhPcERYTXJYMWFvTHBLTDR0OWV5Z21tczgtRy1QeTVPQWpDbnJ0X1MybHdxcWdtcWpSS3gydjFYcnlkRWFlZzFIc2Z0aVRBX1d1eWlvcUxXd3h6aHU3MThsRDhsYV9SODJ0aWpoTHhFazMwblM3ZkZzZW9UMEE2SHdJRnZnd2hoT05XaE1Zb2xMTHpHV1czNmpwTDFLa3o?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-007",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act - Wisconsin State Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFqcXJlZXZXUlQwS0I2TGlZVE9hRVk5ODFlX2JHOHNkN21IbGtrUkdzSjNuaXZVNlFSekk3Zks2OFVhM0hoc0owdHE0Q2hRdlFLUEdZNGdSS0NFdnY1VnpPeHBhSEt1TXIyUGxKZ2",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFqcXJlZXZXUlQwS0I2TGlZVE9hRVk5ODFlX2JHOHNkN21IbGtrUkdzSjNuaXZVNlFSekk3Zks2OFVhM0hoc0owdHE0Q2hRdlFLUEdZNGdSS0NFdnY1VnpPeHBhSEt1TXIyUGxKZ2pGbThEOE9BRE9HaVFmR2hJWXkxX2xrYmZJbjA0QmlFa2J2cDdoeFIyRXZGcVJVRHBwaXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-008",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act - STLtoday.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTRTdGpWaGNUQVoxNU5QeEpIMnk5bVJReXlwQjVXVmNUTkFIRFdWQ1doZFhVVjNpM1N3emh6ZnlvbC1QaHdZbjBRbXJtS3pjZV9BMm1jMmFSVVJkdHd6MEFOYlp5d3dENTFld2N1V2",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTRTdGpWaGNUQVoxNU5QeEpIMnk5bVJReXlwQjVXVmNUTkFIRFdWQ1doZFhVVjNpM1N3emh6ZnlvbC1QaHdZbjBRbXJtS3pjZV9BMm1jMmFSVVJkdHd6MEFOYlp5d3dENTFld2N1V2xPX2VmYWp0Q0VLRjVtblJ5VnNlTm5HMmUwSmRtTWV4ZWRtUlVFU2JZZW9FTHl1d05kWWFfRFBib28?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-009",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act - Daily Gate City",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxPRC1DU1FZdmxFQi0tbDgyT0Q1WWNPelRwQUk5cnhWY1lWVWVCaXlLR0VZNS1mSkctWTY2d0M3YmkwZFp5VWE2QWQyMW1Nbl9SYUlHYlRiVzBzbnV4RDlqVUUxc1hpY1lidHJTanZET2",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRC1DU1FZdmxFQi0tbDgyT0Q1WWNPelRwQUk5cnhWY1lWVWVCaXlLR0VZNS1mSkctWTY2d0M3YmkwZFp5VWE2QWQyMW1Nbl9SYUlHYlRiVzBzbnV4RDlqVUUxc1hpY1lidHJTanZET2pmRGIwX2RCMU9PVjF0UTQ1RWJPaF9VOXN6YkhxaWdHMjBaTzJ3MzdCYlc0OVNQNDlVU1VOT0tRU3c1bmZtUlMxT3RTU182Yi1qTkR5UUQ2V3JDT2s5aGE4LWFBR2JoNHIwOHdsX0JQMEl3WDJaXzlrY0J4YVozNnZWSk5wYWp0Z1dIRnhaUlViOU51eGpYMjdWYlBjUFI2T1J5N29EU2lSWDd3?oc=5",
         "type": "rss"
       }
     ]
@@ -660,6 +734,28 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZTRTdMaW94U3ZDUjZwSWNibWtKS1ZnR1hENzhPcjY5WTdHMGJNY3JlZnM2ZGtROXUyZ3VNb2J3VUdhcDg4bXpwR3FsQ2NHU3h4Z0lsSHlLSGN3NEI3Z0tfMVNreFRNdnZ4enJzdVRTSzROS3Rjd3VwM2NlZThXdWNIZEdBVWw2SXB4TS1rcWxOek5JREVwQ2otdkxVXzJ5VF8tMDktOU9Dd1hSZ1JoYVl6MUZkM3daX2RTWmlsaEJVOEc4RUFyQU9jdzd6X1Noci1PNnczOGdNSXBRZzNxSThB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-16-017",
+    "date": "2026-12-16",
+    "companies": [
+      "essential",
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works files NJ settlement for Essential Utilities merger - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSE56aXUtdTFpS2hKTnFKS1FjSjdTNHkxQXMtczBrWDEtN0h3TmdEWHJxMHQxS05keGxWZkNYSW5CQm9KQ1VxM2g4VEJvd1VWRUhPYVVZN0Y1ZzBoaDd1MmNXRnMzc1VEbDRaSDYwQ2",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSE56aXUtdTFpS2hKTnFKS1FjSjdTNHkxQXMtczBrWDEtN0h3TmdEWHJxMHQxS05keGxWZkNYSW5CQm9KQ1VxM2g4VEJvd1VWRUhPYVVZN0Y1ZzBoaDd1MmNXRnMzc1VEbDRaSDYwQ2EybTVHcUFOTjhFR0UxRXBRb2RMUEh0X2VlUlUyOGdPcF9MS0k0UUZlQ3VZbUtYRGhWdkZJZG9JbEE4RHU4LXNaZV9Qd3E0Y2EzNTZXc1VhUXFiZw?oc=5",
         "type": "rss"
       }
     ]
