@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-21",
+  "date_range": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "generated_at": "2026-12-21T17:46:21.048044Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "energy_recovery-2026-12-16-003",
+      "date": "2026-12-16",
+      "title": "“Energy recovery is essential in the circular economy” - Waste Management World",
+      "importance_score": 1.0
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 6,
+      "last_week": 16,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.0
+    },
+    "industry_general": {
+      "this_week": 6,
+      "last_week": 16,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "kurita": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "energy_recovery": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "essential": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "american_water": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "mueller": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 62,
+        "last": 83,
+        "change_pct": -25.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-15",
+      "event_count": 18,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 17,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 13,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 10,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-15 ~ 2026-12-21）共 62 則事件，重點為「“Energy recovery is essential in the circular e...」。財報、水資源產業通用為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "栗田",
+        "reason": "本週有 1 則相關事件，建議持續追蹤動態。"
+      },
+      {
+        "company": "ERII",
+        "reason": "本週有 2 則相關事件，建議持續追蹤動態。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

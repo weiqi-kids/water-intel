@@ -1,0 +1,16 @@
+{
+  "total_raw": 200,
+  "dup_title": 124,
+  "no_date": 0,
+  "too_old": 62,
+  "gate1_fail": 3,
+  "gate2_fail": 5,
+  "passed": 6,
+  "gate2_samples": [
+    "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+    "VEOEF - Veolia Environnement | News - OTC Markets",
+    "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+    "Pentair plc (PNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+  ]
+}

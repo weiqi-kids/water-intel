@@ -1,5 +1,63 @@
 [
   {
+    "id": "mueller-2026-12-21-001",
+    "date": "2026-12-21",
+    "companies": [
+      "mueller"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mueller Water Products (NYSE:MWA) Looks Like a GARP Candidate for Patient Investors - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxORGs0Zlg1aVNMbndrWFEwUi1TTTg5NURmdTRnY3FyRzkxQ1BVaEhBa0ZYanQzWFpHcmc3UGZGZnVuVEVWQUtzYU05QllVUGMtc0k5eEpuOGVKY2FHMnluSFZFUEVVZTBFY2d1NXdNQj",
+    "sources": [
+      {
+        "name": "mueller",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGs0Zlg1aVNMbndrWFEwUi1TTTg5NURmdTRnY3FyRzkxQ1BVaEhBa0ZYanQzWFpHcmc3UGZGZnVuVEVWQUtzYU05QllVUGMtc0k5eEpuOGVKY2FHMnluSFZFUEVVZTBFY2d1NXdNQjc4NzBBb19HZ2dyb3A3ZzE0Z3lvSG5iZWVNc1ZHTkxvaXNJMGh5bzBLX1NiNTFRbU1SQlpXaWx0SXFyVUJNX0FuRE84YTh1VklKbGJTVXpzNzVjQ3AweFZMYUZTYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-002",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "West Virginia American Water investing $360K in Oak Hill water upgrades - The Register-Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFpNSGdBeHIxM1J5UTlOdzE1ekRtNFdpdnhJRkt0aURyUmVERGRhRGZuakxKUktfd2dvNmhjQ2JQYk1wSTBuU3NicktvRFh5andDWG8tQ09URV9hd2RpZ2dHVnEyN3I0cmVrN1lSUG",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFpNSGdBeHIxM1J5UTlOdzE1ekRtNFdpdnhJRkt0aURyUmVERGRhRGZuakxKUktfd2dvNmhjQ2JQYk1wSTBuU3NicktvRFh5andDWG8tQ09URV9hd2RpZ2dHVnEyN3I0cmVrN1lSUGZnN2RWWTREMWJJSzl0NnRlX2k5MHhfRU5HWlVTcGdKb3RBeUltSlRhdGd4QmYzdXNnRDM2WHVpUlFyMU11UXkxcjg1T2FyRzRoYldVa0k0QXZ0UnhCczY1ck9rVWNqWnNSbld1bjBlcS1jNlhzRC1zQTBDM05EcjFidkxMTHNKaEJZempYUGdjSWduNXY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-001",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "How Many Shares of Cummins or A. O. Smith Pay $1,000 a Month in Dividends? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlpickRsdFdJVllUeHgxTFA0MEFaM1RDSU1qZVB3SU1fbHNITGJNaURyNjFILU1aZWhXaXBqX0NOS2UwcDhFWTBoZnZQOHRoTllPdzAxV2ctUC1MaUNQYVNoSXRoYU1vZTZodEU1Sn",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlpickRsdFdJVllUeHgxTFA0MEFaM1RDSU1qZVB3SU1fbHNITGJNaURyNjFILU1aZWhXaXBqX0NOS2UwcDhFWTBoZnZQOHRoTllPdzAxV2ctUC1MaUNQYVNoSXRoYU1vZTZodEU1SnhMNWUzQ3B4R1BqUkpqQkJoN09KYWwwUk1DUWVqQnBBQWYtd2lrR3FZQ0Z6RQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "american_water-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [
@@ -180,6 +238,28 @@
       {
         "name": "ao_smith",
         "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRC1DU1FZdmxFQi0tbDgyT0Q1WWNPelRwQUk5cnhWY1lWVWVCaXlLR0VZNS1mSkctWTY2d0M3YmkwZFp5VWE2QWQyMW1Nbl9SYUlHYlRiVzBzbnV4RDlqVUUxc1hpY1lidHJTanZET2pmRGIwX2RCMU9PVjF0UTQ1RWJPaF9VOXN6YkhxaWdHMjBaTzJ3MzdCYlc0OVNQNDlVU1VOT0tRU3c1bmZtUlMxT3RTU182Yi1qTkR5UUQ2V3JDT2s5aGE4LWFBR2JoNHIwOHdsX0JQMEl3WDJaXzlrY0J4YVozNnZWSk5wYWp0Z1dIRnhaUlViOU51eGpYMjdWYlBjUFI2T1J5N29EU2lSWDd3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-18-010",
+    "date": "2026-12-18",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Company, I (AWK) Stock Forecasts - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVQVzg4bHNIVVRselZWWGtUeGlsWGVySFZUcEJJRGM4OUZpWmltNzhaYmZ0eWFZLS1MMTg2RUZpT3hQQ1RhTkk5WmV3bE5fci1tSFFkWHktaHBsUFZlNmNJUTNmM1gxYWRqSEpfTE",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUVQVzg4bHNIVVRselZWWGtUeGlsWGVySFZUcEJJRGM4OUZpWmltNzhaYmZ0eWFZLS1MMTg2RUZpT3hQQ1RhTkk5WmV3bE5fci1tSFFkWHktaHBsUFZlNmNJUTNmM1gxYWRqSEpfTE5qY0VoVWc3cEpFQ3dFc2ZlZFB3eXcwTnFZcXQyNDhBWEM?oc=5",
         "type": "rss"
       }
     ]
@@ -404,6 +484,45 @@
       {
         "name": "ao_smith",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObG51MkdnZUNRSVRuSWh4MGltYkVrX0NCYU9XUDZYaVlEVVpiSUVlQ1VUbHNudk9TSThiWXkxbWxQSGROOE9UTWVLV1lWVl9tNE45ZjN0WW1fT09DaUw1eHJHZnFYYS1ISEZOb3lDUDNTVExRYVNubGJwUk5pMW8xSEtrTXFqdE1NYnR2NGs1Y3RrenpBU0tHOVJBZTY3V0JmY2xvSlpVcGtxakxxLUhpc2t6cU5NWG5BLTJJeWZ6SFFCVnpabW1EU0hwSWtxc1ZCQkFBa1lCRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-17-012",
+    "date": "2026-12-17",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water: New Jersey Brings American Water One Step Closer to Essential Utilities Merger - Morningstar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQenRZcm1RMUowN1lGOWQ1OWJKQ2pNX2t4SlNnRVU3UVd1ZWJuTEJaVjhjamlhUmJUSzFUbXpsR0NOOXBiNkxZY2RiUVNwMU9wbjNZTGl2WGd1eFA2TzczdUdwUWFhQV9NSERVWmM0UV",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQenRZcm1RMUowN1lGOWQ1OWJKQ2pNX2t4SlNnRVU3UVd1ZWJuTEJaVjhjamlhUmJUSzFUbXpsR0NOOXBiNkxZY2RiUVNwMU9wbjNZTGl2WGd1eFA2TzczdUdwUWFhQV9NSERVWmM0UVJxUVVQUFozRDQ5MWFrZGoxd1lIVkNpa1NGVlpmbjNHbzhESklUZ203RHh3TVJsUlVmakE1MWxadDlKekk1S1ZwbHVRYTJScWlpSnV2a2RiZWtKcC10aW1JSEdsdTBHNEJrRkRJQkJ6XzhPUHZmU1pCMm83WDhBOHNKcHVkU05GMzRfb2x4WmJB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-013",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Water reform: “A new vision for water” - The House of Commons Library",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBPNmlUSV82RF9mQ05WTWIyajY2dXExRmI0UWFqMWFrSVJnZUdpSGs2bUxoSENSSGRoYkpsdEwyUENNTU9PYi1pWUJOTTJNUEFYY1lTSzZ5N3NxcDdNNzFPRm5NcG5TMk93cTA4aTdPcW",
+    "sources": [
+      {
+        "name": "google_news_water_utility",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPNmlUSV82RF9mQ05WTWIyajY2dXExRmI0UWFqMWFrSVJnZUdpSGs2bUxoSENSSGRoYkpsdEwyUENNTU9PYi1pWUJOTTJNUEFYY1lTSzZ5N3NxcDdNNzFPRm5NcG5TMk93cTA4aTdPcWd0ak5C?oc=5",
         "type": "rss"
       }
     ]

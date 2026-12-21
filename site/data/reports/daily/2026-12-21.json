@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:46:20.960563Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mueller-2026-12-21-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mueller Water Products (NYSE:MWA) Looks Like a GARP Candidate for Patient Investors - ChartMill",
+      "companies": [
+        "mueller"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGs0Zlg1aVNMbndrWFEwUi1TTTg5NURmdTRnY3FyRzkxQ1BVaEhBa0ZYanQzWFpHcmc3UGZGZnVuVEVWQUtzYU05QllVUGMtc0k5eEpuOGVKY2FHMnluSFZFUEVVZTBFY2d1NXdNQjc4NzBBb19HZ2dyb3A3ZzE0Z3lvSG5iZWVNc1ZHTkxvaXNJMGh5bzBLX1NiNTFRbU1SQlpXaWx0SXFyVUJNX0FuRE84YTh1VklKbGJTVXpzNzVjQ3AweFZMYUZTYw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "West Virginia American Water investing $360K in Oak Hill water upgrades - The Register-Herald",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFpNSGdBeHIxM1J5UTlOdzE1ekRtNFdpdnhJRkt0aURyUmVERGRhRGZuakxKUktfd2dvNmhjQ2JQYk1wSTBuU3NicktvRFh5andDWG8tQ09URV9hd2RpZ2dHVnEyN3I0cmVrN1lSUGZnN2RWWTREMWJJSzl0NnRlX2k5MHhfRU5HWlVTcGdKb3RBeUltSlRhdGd4QmYzdXNnRDM2WHVpUlFyMU11UXkxcjg1T2FyRzRoYldVa0k0QXZ0UnhCczY1ck9rVWNqWnNSbld1bjBlcS1jNlhzRC1zQTBDM05EcjFidkxMTHNKaEJZempYUGdjSWduNXY?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mueller",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 200,
+    "dup_title": 124,
+    "too_old": 62,
+    "gate1_blocked": 3,
+    "gate2_blocked": 5,
+    "passed": 6,
+    "pass_rate": "7.9%",
+    "gate2_block_rate": "6.6%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VIE.PA) stock price, news, quote and history - Yahoo Finance UK",
+      "VEOEF - Veolia Environnement | News - OTC Markets",
+      "Veolia Environnement (VIE) Plans Calculator Rollout Across Multiple Regions in 2027 - TradingView",
+      "Pentair plc (PNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "A.O. Smith Corp. stock underperforms Tuesday when compared to competitors - MarketWatch"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為穆勒相關動態：「Mueller Water Products (NYSE:MWA) Looks Like a GARP Candi...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Mueller Water Products (NYSE:MWA) Looks Like a GARP Candidate for Patient Inv...（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "West Virginia American Water investing $360K in Oak Hill water upgrades - The...（財報、水資源產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
