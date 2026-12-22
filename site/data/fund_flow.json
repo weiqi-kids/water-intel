@@ -1,53 +1,47 @@
 {
-  "updated_at": "2026-12-21T17:46:19",
+  "updated_at": "2026-12-22T15:43:38",
   "etfs": {
     "SMH": {
       "name": "VanEck Semiconductor ETF",
-      "latest_price": 462.13,
-      "daily_change_pct": -1.8,
-      "flow_5d": 719375773,
-      "flow_20d": 1166531774,
+      "latest_price": 441.12,
+      "daily_change_pct": -5.32,
+      "flow_5d": 704490574,
+      "flow_20d": -40744823,
       "flow_trend": "inflow",
       "daily_flow": [
         {
-          "date": "2026-11-09",
-          "flow": 348197325,
-          "volume": 14848500,
-          "change_pct": 5.05
-        },
-        {
           "date": "2026-11-10",
-          "flow": -38616480,
+          "flow": -38514320,
           "volume": 10216000,
           "change_pct": -0.78
         },
         {
           "date": "2026-11-11",
-          "flow": 358911053,
+          "flow": 357988007,
           "volume": 15384100,
           "change_pct": 4.82
         },
         {
           "date": "2026-11-12",
-          "flow": -53399869,
+          "flow": -53195663,
           "volume": 10210300,
           "change_pct": -1.03
         },
         {
           "date": "2026-11-13",
-          "flow": -185754996,
+          "flow": -185258988,
           "volume": 12400200,
           "change_pct": -2.99
         },
         {
           "date": "2026-11-16",
-          "flow": -249451755,
+          "flow": -248849457,
           "volume": 10038300,
           "change_pct": -5.11
         },
         {
           "date": "2026-11-17",
-          "flow": -22051980,
+          "flow": -21929469,
           "volume": 12251100,
           "change_pct": -0.39
         },
@@ -59,73 +53,73 @@
         },
         {
           "date": "2026-11-19",
-          "flow": -127725048,
+          "flow": -127407324,
           "volume": 10590800,
           "change_pct": -2.62
         },
         {
           "date": "2026-11-20",
-          "flow": -1114038060,
+          "flow": -1111218900,
           "volume": 23493000,
           "change_pct": -10.6
         },
         {
           "date": "2026-11-23",
-          "flow": 1153997388,
+          "flow": 1151118153,
           "volume": 19194900,
           "change_pct": 15.03
         },
         {
           "date": "2026-11-24",
-          "flow": -497324738,
+          "flow": -496134610,
           "volume": 14876600,
-          "change_pct": -7.26
+          "change_pct": -7.27
         },
         {
           "date": "2026-11-25",
-          "flow": -60229455,
+          "flow": -59948665,
           "volume": 14039500,
-          "change_pct": -1.01
+          "change_pct": -1.0
         },
         {
           "date": "2026-11-27",
-          "flow": 135439040,
+          "flow": 135054270,
           "volume": 7695400,
           "change_pct": 4.17
         },
         {
           "date": "2026-11-30",
-          "flow": 101848208,
+          "flow": 101514644,
           "volume": 11118800,
           "change_pct": 2.08
         },
         {
           "date": "2026-12-01",
-          "flow": 170736030,
+          "flow": 170354710,
           "volume": 9533000,
           "change_pct": 3.99
         },
         {
           "date": "2026-12-02",
-          "flow": -102535102,
+          "flow": -102272416,
           "volume": 8756200,
           "change_pct": -2.51
         },
         {
           "date": "2026-12-03",
-          "flow": 114782250,
+          "flow": 114448338,
           "volume": 8347800,
           "change_pct": 3.02
         },
         {
           "date": "2026-12-04",
-          "flow": -309569040,
+          "flow": -308696400,
           "volume": 10908000,
           "change_pct": -6.05
         },
         {
           "date": "2026-12-07",
-          "flow": -158232778,
+          "flow": -157870482,
           "volume": 9057400,
           "change_pct": -3.96
         },
@@ -137,74 +131,74 @@
         },
         {
           "date": "2026-12-09",
-          "flow": 101520140,
+          "flow": 101283128,
           "volume": 7900400,
           "change_pct": 3.04
         },
         {
           "date": "2026-12-10",
-          "flow": -219357273,
+          "flow": -218766279,
           "volume": 9849900,
           "change_pct": -5.11
         },
         {
           "date": "2026-12-11",
-          "flow": 159323826,
+          "flow": 158853150,
           "volume": 11766900,
           "change_pct": 3.27
         },
         {
           "date": "2026-12-14",
-          "flow": -140513535,
+          "flow": -140050939,
           "volume": 11564900,
-          "change_pct": -2.85
+          "change_pct": -2.84
         },
         {
           "date": "2026-12-15",
-          "flow": -40351020,
+          "flow": -40274886,
           "volume": 7613400,
           "change_pct": -1.28
         },
         {
           "date": "2026-12-16",
-          "flow": 253645719,
+          "flow": 252975585,
           "volume": 11168900,
           "change_pct": 5.54
         },
         {
           "date": "2026-12-17",
-          "flow": 526109018,
+          "flow": 524647198,
           "volume": 14618200,
-          "change_pct": 8.33
+          "change_pct": 8.32
         },
         {
           "date": "2026-12-18",
-          "flow": 23111037,
-          "volume": 9918900,
+          "flow": 23156006,
+          "volume": 9938200,
           "change_pct": 0.5
         },
         {
           "date": "2026-12-21",
-          "flow": -43138981,
-          "volume": 5087144,
-          "change_pct": -1.8
+          "flow": -28079000,
+          "volume": 8162500,
+          "change_pct": -0.73
+        },
+        {
+          "date": "2026-12-22",
+          "flow": -68209215,
+          "volume": 2749263,
+          "change_pct": -5.32
         }
       ]
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
-      "latest_price": 145.72,
-      "daily_change_pct": -2.03,
-      "flow_5d": 734598839,
-      "flow_20d": 1191797325,
+      "latest_price": 139.29,
+      "daily_change_pct": -5.58,
+      "flow_5d": 625167648,
+      "flow_20d": -146445222,
       "flow_trend": "inflow",
       "daily_flow": [
-        {
-          "date": "2026-11-09",
-          "flow": 409895584,
-          "volume": 40107200,
-          "change_pct": 7.5
-        },
         {
           "date": "2026-11-10",
           "flow": -6316928,
@@ -369,32 +363,32 @@
         },
         {
           "date": "2026-12-18",
-          "flow": -1517984,
-          "volume": 37949600,
+          "flow": -1525244,
+          "volume": 38131100,
           "change_pct": -0.03
         },
         {
           "date": "2026-12-21",
-          "flow": -94432993,
-          "volume": 31269203,
-          "change_pct": -2.03
+          "flow": -49633748,
+          "volume": 40683400,
+          "change_pct": -0.82
+        },
+        {
+          "date": "2026-12-22",
+          "flow": -176498852,
+          "volume": 21445790,
+          "change_pct": -5.58
         }
       ]
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor ETF",
-      "latest_price": 78.83,
-      "daily_change_pct": -1.88,
-      "flow_5d": 26531949,
-      "flow_20d": 35996577,
+      "latest_price": 75.39,
+      "daily_change_pct": -5.4,
+      "flow_5d": 25267363,
+      "flow_20d": -3110271,
       "flow_trend": "inflow",
       "daily_flow": [
-        {
-          "date": "2026-11-09",
-          "flow": 15727776,
-          "volume": 3030400,
-          "change_pct": 7.03
-        },
         {
           "date": "2026-11-10",
           "flow": -716704,
@@ -421,15 +415,15 @@
         },
         {
           "date": "2026-11-16",
-          "flow": -11563410,
+          "flow": -11535680,
           "volume": 2773000,
           "change_pct": -5.22
         },
         {
           "date": "2026-11-17",
-          "flow": 384142,
+          "flow": 366681,
           "volume": 1746100,
-          "change_pct": 0.29
+          "change_pct": 0.28
         },
         {
           "date": "2026-11-18",
@@ -439,19 +433,19 @@
         },
         {
           "date": "2026-11-19",
-          "flow": -5309136,
+          "flow": -5280282,
           "volume": 2885400,
-          "change_pct": -2.42
+          "change_pct": -2.41
         },
         {
           "date": "2026-11-20",
-          "flow": -26867897,
+          "flow": -26833930,
           "volume": 3396700,
           "change_pct": -10.67
         },
         {
           "date": "2026-11-23",
-          "flow": 37286602,
+          "flow": 37246161,
           "volume": 4044100,
           "change_pct": 13.92
         },
@@ -465,7 +459,7 @@
           "date": "2026-11-25",
           "flow": -2217446,
           "volume": 4525400,
-          "change_pct": -0.7
+          "change_pct": -0.71
         },
         {
           "date": "2026-11-27",
@@ -477,31 +471,31 @@
           "date": "2026-11-30",
           "flow": 3390684,
           "volume": 1813200,
-          "change_pct": 2.58
+          "change_pct": 2.59
         },
         {
           "date": "2026-12-01",
-          "flow": 7601088,
+          "flow": 7579616,
           "volume": 2147200,
-          "change_pct": 4.77
+          "change_pct": 4.76
         },
         {
           "date": "2026-12-02",
-          "flow": -4028442,
+          "flow": -4008400,
           "volume": 2004200,
-          "change_pct": -2.58
+          "change_pct": -2.57
         },
         {
           "date": "2026-12-03",
-          "flow": 4303233,
+          "flow": 4288744,
           "volume": 1448900,
-          "change_pct": 3.92
+          "change_pct": 3.91
         },
         {
           "date": "2026-12-04",
-          "flow": -10827004,
+          "flow": -10805691,
           "volume": 2131300,
-          "change_pct": -6.45
+          "change_pct": -6.44
         },
         {
           "date": "2026-12-07",
@@ -519,7 +513,7 @@
           "date": "2026-12-09",
           "flow": 5572944,
           "volume": 2433600,
-          "change_pct": 3.25
+          "change_pct": 3.26
         },
         {
           "date": "2026-12-10",
@@ -531,7 +525,7 @@
           "date": "2026-12-11",
           "flow": 6103146,
           "volume": 2075900,
-          "change_pct": 4.24
+          "change_pct": 4.25
         },
         {
           "date": "2026-12-14",
@@ -553,9 +547,9 @@
         },
         {
           "date": "2026-12-17",
-          "flow": 17927889,
+          "flow": 17900350,
           "volume": 2753900,
-          "change_pct": 8.83
+          "change_pct": 8.82
         },
         {
           "date": "2026-12-18",
@@ -565,9 +559,15 @@
         },
         {
           "date": "2026-12-21",
-          "flow": -1725702,
-          "volume": 1142849,
-          "change_pct": -1.88
+          "flow": -1206520,
+          "volume": 2154500,
+          "change_pct": -0.7
+        },
+        {
+          "date": "2026-12-22",
+          "flow": -2317283,
+          "volume": 538903,
+          "change_pct": -5.4
         }
       ]
     }
