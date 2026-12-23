@@ -1,0 +1,16 @@
+{
+  "total_raw": 241,
+  "dup_title": 134,
+  "no_date": 0,
+  "too_old": 70,
+  "gate1_fail": 3,
+  "gate2_fail": 7,
+  "passed": 27,
+  "gate2_samples": [
+    "Energy Recovery, Inc. (ERII) Stock Price and Data - Business Insider",
+    "Energy Recovery Inc (FRA:5E2) Stock Price & 30 Year Financial Data - GuruFocus",
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Veolia Environnement SA Market Cap – BX:VVD - TradingView",
+    "VEOEF - Veolia Environnement | News - OTC Markets"
+  ]
+}
