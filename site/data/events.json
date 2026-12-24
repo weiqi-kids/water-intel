@@ -1,5 +1,46 @@
 [
   {
+    "id": "kurita-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [
+      "kurita"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kurita Water Industries Ltd. Market Cap – TSE:6370 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAzNm55WEc4MVRNUlRnN0N4cGtiWDFkbVhRM3VNQjh3VTByWmMxM0N1LU1iZ0ZrS1BlWUU2VS1kOHpnR1EtdFh0YlFGU1lwdGh5Vk1uMzFBdzlDVF83c1k2MDFGZ3dWY2hoNU90OERjbG",
+    "sources": [
+      {
+        "name": "kurita",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzNm55WEc4MVRNUlRnN0N4cGtiWDFkbVhRM3VNQjh3VTByWmMxM0N1LU1iZ0ZrS1BlWUU2VS1kOHpnR1EtdFh0YlFGU1lwdGh5Vk1uMzFBdzlDVF83c1k2MDFGZ3dWY2hoNU90OERjbGtqVTRaVXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Inc (A2A.HM) stock historical prices and data - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EZHhxRVU3N1FHNGR2N2w5dExGcUwyVGF4QkFGbzczM1Nlb3V3MTVmdy1FQ1lZRWdQYU41cmtncGgwNGtPbmVxRmRGYzBkUlVIUGE4NVMzS1RxT0xvdW9B?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EZHhxRVU3N1FHNGR2N2w5dExGcUwyVGF4QkFGbzczM1Nlb3V3MTVmdy1FQ1lZRWdQYU41cmtncGgwNGtPbmVxRmRGYzBkUlVIUGE4NVMzS1RxT0xvdW9B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [],
@@ -113,6 +154,44 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM200ajI2aVBrLWRkZjJGanhXWk1KcDVzMElKd1g0SklVS1RKNmtZRFVRLWdHTGVUM2tGRHhZNlFuX1J6U2ZCMlVabExLak1xVDBmbDZ6LXZtVk54WFVDX1RsNEYxLUxKcUM0ajVJUE41V3UwWUhScUJ3STduQ1FCbFFoRWw4MGY1S1VDelc5N2Q3QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-23-007",
+    "date": "2026-12-23",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Energy Recovery, Inc. Market Cap – NASDAQ:ERII - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBJN0ZIMXV4cW9UdkVldDR5VGFQM3UtN2FrOE0wVFhJRDVyMThVbkRjOTFiYTdYYlduSTN2LVd6ZkJzdVVzRjJIQnlIWmE1S1h1blBvXzZ6LUNVUWo4VUxBeGlvYkFQT2JjVElkb2ZDQk",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJN0ZIMXV4cW9UdkVldDR5VGFQM3UtN2FrOE0wVFhJRDVyMThVbkRjOTFiYTdYYlduSTN2LVd6ZkJzdVVzRjJIQnlIWmE1S1h1blBvXzZ6LUNVUWo4VUxBeGlvYkFQT2JjVElkb2ZDQk5ITWdrZzJtLVFR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-23-008",
+    "date": "2026-12-23",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Inc (A2A.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rNlhtX1RaZXN6bk1ucFhibmRIWjlnT0p2TGRlMG5zdVQtT2tQTEF1dnd4VUdzSnUyOFBkUDhjNzRiZDFpZTJQUWhLZjBGUVM3TzhEWnRfMW5XUzVpZW5tZXlUbVE?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rNlhtX1RaZXN6bk1ucFhibmRIWjlnT0p2TGRlMG5zdVQtT2tQTEF1dnd4VUdzSnUyOFBkUDhjNzRiZDFpZTJQUWhLZjBGUVM3TzhEWnRfMW5XUzVpZW5tZXlUbVE?oc=5",
         "type": "rss"
       }
     ]
@@ -653,6 +732,25 @@
     ]
   },
   {
+    "id": "unknown-2026-12-22-028",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "California American Water Encourages Customers to Learn About New Rates and Available Bill Assistance Programs - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0g0MVlFcmRtdDhISUZaN0FLT3JnY2JyazZITHFNZExwaEdqdGdyUGVNQmlGeEdfSmtpWXlEMjdVNHk1R3p1Q0ttYVdlUnNjcVZOVWNGQ2JneGFyY1V2OE0xaXFFeFJTNGVteU4tTi",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0g0MVlFcmRtdDhISUZaN0FLT3JnY2JyazZITHFNZExwaEdqdGdyUGVNQmlGeEdfSmtpWXlEMjdVNHk1R3p1Q0ttYVdlUnNjcVZOVWNGQ2JneGFyY1V2OE0xaXFFeFJTNGVteU4tTi1oZGVpV2FLeklSWlRvSmJuamt2c0d5aFVzRGpNUzZ2emVaV3RNZ2ZSM0l3WlNDOVp2emRIeTVsTFlzMFRuX3hxUlY4cGRuUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "mueller-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -909,6 +1007,27 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQSWQ4QlpnX2hOam91aEFqcllqRlBqQlk0ZUxJUXlWTGFwd2s1VVlzMGIzMEVvY0Q0VlA3cGtUNi0ybzR0bEIzbUxkZGprdGZwMjhWY2hmSnZHNlpCODh0N2ZGZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kurita-2026-12-21-014",
+    "date": "2026-12-21",
+    "companies": [
+      "kurita"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Kurita Water Industries (6370) 2Q IR Meeting: US Loss Contained, Margin Recovery Slow; Neutral - Smartkarma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNktRTE9pWDEzYXpXVE8tMEsxM0M4V1VVMUpRWmVYZDBuRmlaMnl6NU1rN012UHExM0YzNXVrdVlKejNQZGkzLTg5dTlTaWN6azlidTJvTkNQbkpzV1ljNFNZRllDUnliUmE4LXZvbT",
+    "sources": [
+      {
+        "name": "kurita",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNktRTE9pWDEzYXpXVE8tMEsxM0M4V1VVMUpRWmVYZDBuRmlaMnl6NU1rN012UHExM0YzNXVrdVlKejNQZGkzLTg5dTlTaWN6azlidTJvTkNQbkpzV1ljNFNZRllDUnliUmE4LXZvbTRpeU8yaGY0TlpKUDdpX2tfbzlKQUZlWG1NWXNGQzUwS3pfVGlPV2x6S0hQTTRacHhZaGVyelFvV3VPQlk2Mzg4cHRFMUJoQ2dKcWpfRUpNaW9ORUk?oc=5",
         "type": "rss"
       }
     ]
@@ -1215,6 +1334,24 @@
       {
         "name": "mueller",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15NFI2NmdNLXBFUUgxb0E4b3dwZlBaMlNvMmc1OWl4RkFYWVJuWkpma0lNLXllQmpWdUhnRWZ5VTB4dGh3THhz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-18-015",
+    "date": "2026-12-18",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VVD.DE) stock price, news, quote and history - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ldWJVYU0wN0lGM2Z2bHhvYUtXenRPVmZ4QUNDSThQbkFSYTlvcnMzaXNHR01WVHJqd3hZZUlWbFpnVDJQQmd1Z0RmOWtPdnZ6Wl9wVA?oc=5\" target=\"_blank\">Veolia Enviro",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ldWJVYU0wN0lGM2Z2bHhvYUtXenRPVmZ4QUNDSThQbkFSYTlvcnMzaXNHR01WVHJqd3hZZUlWbFpnVDJQQmd1Z0RmOWtPdnZ6Wl9wVA?oc=5",
         "type": "rss"
       }
     ]
