@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:36:46.801322Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "essential-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Essential Utilities (WTRG) Stock Looks Overvalued Based On Its Dividend Outlook - Yahoo Finance",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "guidance",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOajloeHZmV2M2SzdqQmUzX0REOVI2enVDUUQ5MzZSdFNVTndGQm9uRTNCMnhIdjhRdmJwaVVTODJpXzY1OVZpWnB4bU55eTRKUnVPdGdWVlVKN0JuTjV3c0dZcmN4cEM3WERBdk04T1R2VnV3cE05UTZVZU1fTlA2RElZZnZpTGE5ajhRS09hUkRud2loTHpyTnNiVFJ3MUh1bTFn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "guidance",
+        "count": 1
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 241,
+    "dup_title": 147,
+    "too_old": 76,
+    "gate1_blocked": 3,
+    "gate2_blocked": 5,
+    "passed": 10,
+    "pass_rate": "10.6%",
+    "gate2_block_rate": "5.3%",
+    "gate2_samples": [
+      "Energy Recovery, Inc. (ERII) Stock Price and Data - Business Insider",
+      "Energy Recovery Inc (FRA:5E2) Stock Price & 30 Year Financial Data - GuruFocus",
+      "Veolia Environnement SA Market Cap – BX:VVD - TradingView",
+      "Veolia Environnement SA (VVD.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "EURONEXT:VI6F2028 Seasonals Chart - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為必要公用相關動態：「Essential Utilities (WTRG) Stock Looks Overvalued Based O...」。主要關注主題為展望、水資源產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Essential Utilities (WTRG) Stock Looks Overvalued Based On Its Dividend Outlo...（展望、水資源產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "必要公用為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
