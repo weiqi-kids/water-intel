@@ -1,0 +1,15 @@
+{
+  "total_raw": 241,
+  "dup_title": 151,
+  "no_date": 0,
+  "too_old": 76,
+  "gate1_fail": 5,
+  "gate2_fail": 4,
+  "passed": 5,
+  "gate2_samples": [
+    "Energy Recovery Inc (FRA:5E2) Stock Price & 30 Year Financial Data - GuruFocus",
+    "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Veolia Environnement SA Market Cap – BX:VVD - TradingView",
+    "EURONEXT:VI6F2028 Seasonals Chart - TradingView"
+  ]
+}

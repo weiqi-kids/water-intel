@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-26",
+  "date_range": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "generated_at": "2026-12-26T14:48:53.772586Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "kurita-2026-12-21-014",
+      "date": "2026-12-21",
+      "title": "Kurita Water Industries (6370) 2Q IR Meeting: US Loss Contained, Margin Recovery Slow; Neutral - Smartkarma",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 12,
+      "last_week": 8,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.0
+    },
+    "industry_general": {
+      "this_week": 18,
+      "last_week": 7,
+      "week_over_week_change": "+157%",
+      "sentiment_this_week": 0.0
+    },
+    "smart_water": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "semiconductor_ultrapure_water": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "regulation": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "guidance": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "mueller": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "ao_smith": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "essential": {
+      "event_count": 10,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "american_water": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "kurita": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 67,
+        "last": 86,
+        "change_pct": -22.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-20",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 14,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 29,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 0,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-20 ~ 2026-12-26）共 67 則事件，重點為「Kurita Water Industries (6370) 2Q IR Meeting: U...」。水資源產業通用、財報、智慧水務為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "必要公用",
+        "reason": "本週出現 10 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
