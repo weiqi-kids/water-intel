@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:50:50.991341Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "essential-2026-12-28-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "NJ Board of Public Utilities approves American Water, Essential Utilities proposed merger - Pipeline and Gas Journal",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21MTkNGZHBUbFlkUmhtYnpPRHN2X0MtTDBfLV9UNXdWSXgwdXFtblZ3MDhHbVpRN3ZqSVlwSmtzaXFmWHJQbW9qRVhGUGZLb1FmM3NqeTE1ZGl3Q3NrVUJuYm1ESFFrbFFvUm9IZVNCckFnS2RDTDZLLVJKc0NpLU5SUndJdEYwaDV4TUFZZ21rczVlOGpET1lJVFZKSDdULTZyVmJrQ1F1eV92UDgydkpxZW01MFRsLUJRbDVlZWs2OFk3S283bg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 144,
+    "too_old": 80,
+    "gate1_blocked": 9,
+    "gate2_blocked": 3,
+    "passed": 4,
+    "pass_rate": "4.2%",
+    "gate2_block_rate": "3.1%",
+    "gate2_samples": [
+      "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar",
+      "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為必要公用相關動態：「NJ Board of Public Utilities approves American Water, Ess...」。主要關注主題為財報、水資源產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "NJ Board of Public Utilities approves American Water, Essential Utilities pro...（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "必要公用為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

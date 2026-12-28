@@ -1,5 +1,44 @@
 [
   {
+    "id": "essential-2026-12-28-001",
+    "date": "2026-12-28",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NJ Board of Public Utilities approves American Water, Essential Utilities proposed merger - Pipeline and Gas Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21MTkNGZHBUbFlkUmhtYnpPRHN2X0MtTDBfLV9UNXdWSXgwdXFtblZ3MDhHbVpRN3ZqSVlwSmtzaXFmWHJQbW9qRVhGUGZLb1FmM3NqeTE1ZGl3Q3NrVUJuYm1ESFFrbFFvUm9IZV",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM21MTkNGZHBUbFlkUmhtYnpPRHN2X0MtTDBfLV9UNXdWSXgwdXFtblZ3MDhHbVpRN3ZqSVlwSmtzaXFmWHJQbW9qRVhGUGZLb1FmM3NqeTE1ZGl3Q3NrVUJuYm1ESFFrbFFvUm9IZVNCckFnS2RDTDZLLVJKc0NpLU5SUndJdEYwaDV4TUFZZ21rczVlOGpET1lJVFZKSDdULTZyVmJrQ1F1eV92UDgydkpxZW01MFRsLUJRbDVlZWs2OFk3S283bg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-001",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith Corporation (3SM.DE) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MU1hzbEZ0dDZpR1VwOTNKYy14aFQya0NoNE5QV3FGVGI2UTZtV1hqOFZ3cEd6Unp5b1Ztb0JGZHBlMWhYcDBxWEhmTUgxV3ZfYklHQ2toN0ZQMGoxQ193?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MU1hzbEZ0dDZpR1VwOTNKYy14aFQya0NoNE5QV3FGVGI2UTZtV1hqOFZ3cEd6Unp5b1Ztb0JGZHBlMWhYcDBxWEhmTUgxV3ZfYklHQ2toN0ZQMGoxQ193?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "american_water-2026-12-26-001",
     "date": "2026-12-26",
     "companies": [
@@ -15,6 +54,26 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRWcwYXNYcDM0TTlTVW5xamFDX1d0Sm9CMEx0M0FyR3Rna0tTVUI0aVpSMXBXWGVrNWN0akZfXy1WVzNsTXA1U2NtNEx0WF80bDRCeDJkQWY0cVFEejVDeFRhVlhrVVJkZnI1V0hWSEYtalNUUXp4VS1Veno5Wk53U2Jkc0cwOW8zVEx0TU1XYzVsMl92bkNHSWFKR2FmZ2NjR3pfa3F6cTM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Donates More Than $1 Million Through United Way And Food Bank Campaigns - Pulse 2.0",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWdWQlJxZUdQUU83dHBVVXBNdHB3Y0RQU016TGFYVmJsUGZSRUhWbXF2VktVSm90T0lLQ0xWek1IZ1FmNkZ1OHNQR0VQVm0zOHpWZ3JQWk9wbTFidlJianAycTBod1NxVUFSVndhel",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWdWQlJxZUdQUU83dHBVVXBNdHB3Y0RQU016TGFYVmJsUGZSRUhWbXF2VktVSm90T0lLQ0xWek1IZ1FmNkZ1OHNQR0VQVm0zOHpWZ3JQWk9wbTFidlJianAycTBod1NxVUFSVndhelhydVFuRm05Y3VUcnN2LTFmNExhNUJzVW5HbHd1Z0pIbjVhQzk2eFVqWlRpRldSTWxXb2NRR0QwWlJfUllrWDNJ?oc=5",
         "type": "rss"
       }
     ]
@@ -157,6 +216,27 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CYXhVMkdSZUdIZkFzMXhNQV96Nkl4UUVHRVdyUEVHNmZJaWVYbGduYzdDOWdsV1FKek5ZOTh5LXAydHNUUmJxbHVPNXFfOTlZLUtjMC1fU3pkVVRT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Inc (A2A.HM) stock historical prices and data - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1Xy1UYXo2b0lIcGNTZGRuODJDeUV0TEtvZzYzRDhpQVVCZjJHLW9xQ3NaLWhNU01oWGVtQmlHU19fdzlFN1RxcU0yc0JLX3psS1dxUGp0WTVRN3JTa284?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1Xy1UYXo2b0lIcGNTZGRuODJDeUV0TEtvZzYzRDhpQVVCZjJHLW9xQ3NaLWhNU01oWGVtQmlHU19fdzlFN1RxcU0yc0JLX3psS1dxUGp0WTVRN3JTa284?oc=5",
         "type": "rss"
       }
     ]

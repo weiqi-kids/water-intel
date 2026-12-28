@@ -1,0 +1,14 @@
+{
+  "total_raw": 240,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 80,
+  "gate1_fail": 9,
+  "gate2_fail": 3,
+  "passed": 4,
+  "gate2_samples": [
+    "Veolia Environnement SA (VEOEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar",
+    "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView"
+  ]
+}
