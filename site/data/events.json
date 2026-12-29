@@ -1,5 +1,85 @@
 [
   {
+    "id": "unknown-2026-12-29-001",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "semiconductor_ultrapure_water"
+    ],
+    "impact": "neutral",
+    "title": "Quantum Distributed Approach Recovers 87% Correlation Energy In H34 - Quantum Zeitgeist",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxORmNHU0s4M0RxVFREbldJcWNDWl9mSFBtWE4zS0ZKMjlvdmpBeFdFX0JUandkMXdSdkdzVDg3amx2OGNfZkpFdVVrbE85TUpWY1RBU2s4XzBCQTNkSzYzNFJFX1lmZHF2ZUJtMHhoSz",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmNHU0s4M0RxVFREbldJcWNDWl9mSFBtWE4zS0ZKMjlvdmpBeFdFX0JUandkMXdSdkdzVDg3amx2OGNfZkpFdVVrbE85TUpWY1RBU2s4XzBCQTNkSzYzNFJFX1lmZHF2ZUJtMHhoSzEta2VUampLMkk4RDZnTURlcUtkYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-002",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "smart_water",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hot water, delivered - Hamilton County Reporter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXN1ZlUHJxd2t3aWprX2ZRNzhGTXl4RDR6T00yb0dRaHVsWExnR0ZXMHJVOUhXc2N5V1dWS2tRanQ2UDZUbWpMbTBITVNZc1IxZ0w1NEZ1MDUyZmcy?oc=5\" target=\"_blank\">Hot",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXN1ZlUHJxd2t3aWprX2ZRNzhGTXl4RDR6T00yb0dRaHVsWExnR0ZXMHJVOUhXc2N5V1dWS2tRanQ2UDZUbWpMbTBITVNZc1IxZ0w1NEZ1MDUyZmcy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-29-003",
+    "date": "2026-12-29",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Signs Merger Deal With American Water | WTRG SEC Filing - Form 425 - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXo2bjdqdmRfSHRrN3VwX1dlNi1xRTNQaGJ3LTUyY0theDZfTENEaTVzLXpjdFZyLUNmWk1RejlJNnZzUWlUVnpNZU1KVklVOVFnZzA2ODY5UHZUVWVaMWZFVGh4QUZ1U0F0OVNIRk",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXo2bjdqdmRfSHRrN3VwX1dlNi1xRTNQaGJ3LTUyY0theDZfTENEaTVzLXpjdFZyLUNmWk1RejlJNnZzUWlUVnpNZU1KVklVOVFnZzA2ODY5UHZUVWVaMWZFVGh4QUZ1U0F0OVNIRkx0OF9mdU5ORk80OWNiSm1RaWM0VjBTWjFkMThFWHAzQmgxYW9RVHdzMmpNclFWdkJaem5sSEZXUFNHUjhoYlFNZ3VFLTVTRVQ1U2Q3NTNSWTBOUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-29-004",
+    "date": "2026-12-29",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZvbW94Z0lPYTBwa1hDMEdsRjhUQ2VKYU5PQ0Y1b3VSaUVBREhWMlNjRzhjRjJkYVBvTGotQ1FVdGotbDBIMnlSb2FkajBnTThJUlNPcE1HYmZOcS1zdDJSZk9JcmRCWjVlMlc1UV",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZvbW94Z0lPYTBwa1hDMEdsRjhUQ2VKYU5PQ0Y1b3VSaUVBREhWMlNjRzhjRjJkYVBvTGotQ1FVdGotbDBIMnlSb2FkajBnTThJUlNPcE1HYmZOcS1zdDJSZk9JcmRCWjVlMlc1UV9VS2lrT1FIMzUzeEhheWdpeDMyN2V6alVsRmNfSzZxYUhjUHB6b2hjMW1STTgtakZFOGtfa3hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "essential-2026-12-28-001",
     "date": "2026-12-28",
     "companies": [
@@ -21,6 +101,44 @@
     ]
   },
   {
+    "id": "unknown-2026-12-28-002",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Virginia Totaling $28,000 - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUGxSeTh4eElRMWJRaVpfLVFJX0laNmlZMWNlQmxna1Q3aDdZMlptcmtJNWJKOWR5SWhmb1ZzSkRZOWJVSGNMVVgydHJNQzY3REJxcC13WmNOWWtRMjUyM1dPWEJENUxNSVN0U0dNcW",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUGxSeTh4eElRMWJRaVpfLVFJX0laNmlZMWNlQmxna1Q3aDdZMlptcmtJNWJKOWR5SWhmb1ZzSkRZOWJVSGNMVVgydHJNQzY3REJxcC13WmNOWWtRMjUyM1dPWEJENUxNSVN0U0dNcWZpNEtpN1JMTGc5VFNXeUxTbGo4U203NVhaY3hwTE11dkNmWnFjWjFvZEpiNGY3SFZvcFl2bEF3QXB4QldKcGZuV0MtRVhCWE45cGRMOWUwcHBwR3RlLWRJV3ljMVVVYXJReno3dlloRFY5R3FqYkZJdDhvWVpuNGdr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-003",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000 - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxORHc1ZzExdlZqb01XRF9RWjAwdmc0NGhYTE9URVZNcEh4aHQta2FEcTNXWVFMM3A0ZFZXMElLTjNhVFcyRlRwdy0tQU4tNXlKODFjbzJMdVowd1M5U0podzZBTzZMSXFaRUVWTkx3OE",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORHc1ZzExdlZqb01XRF9RWjAwdmc0NGhYTE9URVZNcEh4aHQta2FEcTNXWVFMM3A0ZFZXMElLTjNhVFcyRlRwdy0tQU4tNXlKODFjbzJMdVowd1M5U0podzZBTzZMSXFaRUVWTkx3OEd6VWF6SUxmV2NSUDlqS28xQ3JicW03c2tCVlFsY0U0N21mQ2NheVlzcHFJTVFZclQ2REZUR3BoSVJxcjNzYVYxbmpEeGRvN29mSm00WmhaT0Z6R0dfRHdoNURJWHM2RTZQbVdwaF9LRWRVNU5rUVg4TmI3Tjk3V21M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-27-001",
     "date": "2026-12-27",
     "companies": [],
@@ -34,6 +152,26 @@
       {
         "name": "ao_smith",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MU1hzbEZ0dDZpR1VwOTNKYy14aFQya0NoNE5QV3FGVGI2UTZtV1hqOFZ3cEd6Unp5b1Ztb0JGZHBlMWhYcDBxWEhmTUgxV3ZfYklHQ2toN0ZQMGoxQ193?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-27-002",
+    "date": "2026-12-27",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Many Shares of Watermark Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0cwQS1mZTByRjJKWVBKWU1TZ194Q0x2NmwtVHZva25NR1lGWnJsTm9zbTNwTHA3b29FdnVNQVhORU5WQzRsVXh5SExMeVVxVVpfYUNfNFoxSDVfZUUxSFFUc2FoWExwRXdEc3Y3aG",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0cwQS1mZTByRjJKWVBKWU1TZ194Q0x2NmwtVHZva25NR1lGWnJsTm9zbTNwTHA3b29FdnVNQVhORU5WQzRsVXh5SExMeVVxVVpfYUNfNFoxSDVfZUUxSFFUc2FoWExwRXdEc3Y3aGpDdGZBVmFyT2N6cUVza19oTDBVc0JtX3lveU1DMXZZbW5sS0hiMTV5UlU5T0RTTHBobFU2TFBBZDVCYWp2aGpmUkVfOEdxbUp6Um9qZndCcGZUODJvaU1SSFcyUlRTcnJ3NlZPcFUxbw?oc=5",
         "type": "rss"
       }
     ]
@@ -74,6 +212,26 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWdWQlJxZUdQUU83dHBVVXBNdHB3Y0RQU016TGFYVmJsUGZSRUhWbXF2VktVSm90T0lLQ0xWek1IZ1FmNkZ1OHNQR0VQVm0zOHpWZ3JQWk9wbTFidlJianAycTBod1NxVUFSVndhelhydVFuRm05Y3VUcnN2LTFmNExhNUJzVW5HbHd1Z0pIbjVhQzk2eFVqWlRpRldSTWxXb2NRR0QwWlJfUllrWDNJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Licensable picture: A bottle of water with the logo of Veolia Environnement is pictured during the Veolia Environnement Innovation Day in Paris - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxNY0dEMjV4QjVNQlpZT1otZmY1RTRKRkJXd01wYjdKRzN3cVBFcHFpXzM4X3BnZm1JZGxaWWpicGxPbkVub21MOXJOZVlZZmpKZjh0X3ppU0lGMDJDSlF2VTZvVzZxaVNIQ0hfT2RqZz",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNY0dEMjV4QjVNQlpZT1otZmY1RTRKRkJXd01wYjdKRzN3cVBFcHFpXzM4X3BnZm1JZGxaWWpicGxPbkVub21MOXJOZVlZZmpKZjh0X3ppU0lGMDJDSlF2VTZvVzZxaVNIQ0hfT2RqZzk5UUlkWEFWMzJQNTFRUEZaMnZFZTR1MEJOMlFfUzhpWkhHSklybWtEQ0ItUEJzUVRBUi04eFoyNmN6R25UdHZ4WGdmN2J2azJVYWF3QUxaQk5lYjIzY2JVb29QTmpKYzJFbGxDOEZlcEFUMUFfVEFkZVJvdllTUGxzdHB4QXBkdE5QVlUyT2gxU19kRmRrRkhjWllPT2hKdnZLcElseGVpUXhMNWtLM3oyY0k0S1h4bWRXTXU3TFBfY3pkT2RPYk1ZT1hCYnA2UmcxY28?oc=5",
         "type": "rss"
       }
     ]
@@ -237,6 +395,24 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1Xy1UYXo2b0lIcGNTZGRuODJDeUV0TEtvZzYzRDhpQVVCZjJHLW9xQ3NaLWhNU01oWGVtQmlHU19fdzlFN1RxcU0yc0JLX3psS1dxUGp0WTVRN3JTa284?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-24-005",
+    "date": "2026-12-24",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Veolia Environnement S.A. (VEOEY) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE00cUlZblltc1NYRXcyLVJwWE1lWjF0VVktRERPMGRrQS02MnkyRHUzajVET1RTYzVtczVSa0xCY1Zyc01NRWlCVFBfWDRaN2plazFB?oc=5\" target=\"_blank\">Veolia Environn",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00cUlZblltc1NYRXcyLVJwWE1lWjF0VVktRERPMGRrQS02MnkyRHUzajVET1RTYzVtczVSa0xCY1Zyc01NRWlCVFBfWDRaN2plazFB?oc=5",
         "type": "rss"
       }
     ]
@@ -579,6 +755,26 @@
       {
         "name": "essential",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTG54LThZRzdQYjVvM19xcUVua19zX1dfREZtcEI3TE1OVG5pd1JCWEY2ekRFZDhPQzNfWVRNOHB0bVc2enNyUnhXeHlEdzJtdkswdENSSE1UUVpXTWNB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-018",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "wastewater_treatment",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Water and Wastewater Treatment Equipment Market Report 2035 - Market Research Future",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnFIdFNVdVcyamQzejVWZEhZVnNFWUlGeExzSlZhQm1xZExaQUpqY202OUQ1eHhjRGloQk5BQ2tjbm5pMnNDVHAxYW1hT2phWXpwc3BqUEtvYmRhUjNmV3NIVldzWGswQU5LX1hNb2",
+    "sources": [
+      {
+        "name": "pentair",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnFIdFNVdVcyamQzejVWZEhZVnNFWUlGeExzSlZhQm1xZExaQUpqY202OUQ1eHhjRGloQk5BQ2tjbm5pMnNDVHAxYW1hT2phWXpwc3BqUEtvYmRhUjNmV3NIVldzWGswQU5LX1hNb2FNcVZFRjlUd3J1ckZOZVZIcVcxOW0yMFY0VEtDY0pkcnZrMURzMll0NA?oc=5",
         "type": "rss"
       }
     ]

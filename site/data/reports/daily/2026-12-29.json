@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:22:23.843214Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "american_water-2026-12-29-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year? - Yahoo Finance",
+      "companies": [
+        "american_water"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZvbW94Z0lPYTBwa1hDMEdsRjhUQ2VKYU5PQ0Y1b3VSaUVBREhWMlNjRzhjRjJkYVBvTGotQ1FVdGotbDBIMnlSb2FkajBnTThJUlNPcE1HYmZOcS1zdDJSZk9JcmRCWjVlMlc1UV9VS2lrT1FIMzUzeEhheWdpeDMyN2V6alVsRmNfSzZxYUhjUHB6b2hjMW1STTgtakZFOGtfa3hn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-29-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hot water, delivered - Hamilton County Reporter",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "smart_water",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXN1ZlUHJxd2t3aWprX2ZRNzhGTXl4RDR6T00yb0dRaHVsWExnR0ZXMHJVOUhXc2N5V1dWS2tRanQ2UDZUbWpMbTBITVNZc1IxZ0w1NEZ1MDUyZmcy?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "essential-2026-12-29-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Essential Utilities Signs Merger Deal With American Water | WTRG SEC Filing - Form 425 - StockTitan",
+      "companies": [
+        "essential"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXo2bjdqdmRfSHRrN3VwX1dlNi1xRTNQaGJ3LTUyY0theDZfTENEaTVzLXpjdFZyLUNmWk1RejlJNnZzUWlUVnpNZU1KVklVOVFnZzA2ODY5UHZUVWVaMWZFVGh4QUZ1U0F0OVNIRkx0OF9mdU5ORk80OWNiSm1RaWM0VjBTWjFkMThFWHAzQmgxYW9RVHdzMmpNclFWdkJaem5sSEZXUFNHUjhoYlFNZ3VFLTVTRVQ1U2Q3NTNSWTBOUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Quantum Distributed Approach Recovers 87% Correlation Energy In H34 - Quantum Zeitgeist",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "semiconductor_ultrapure_water"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmNHU0s4M0RxVFREbldJcWNDWl9mSFBtWE4zS0ZKMjlvdmpBeFdFX0JUandkMXdSdkdzVDg3amx2OGNfZkpFdVVrbE85TUpWY1RBU2s4XzBCQTNkSzYzNFJFX1lmZHF2ZUJtMHhoSzEta2VUampLMkk4RDZnTURlcUtkYw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "semiconductor_ultrapure_water": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "smart_water": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "essential",
+        "count": 1
+      },
+      {
+        "id": "american_water",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "semiconductor_ultrapure_water",
+        "count": 1
+      },
+      {
+        "id": "smart_water",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 219,
+    "dup_title": 125,
+    "too_old": 73,
+    "gate1_blocked": 9,
+    "gate2_blocked": 2,
+    "passed": 10,
+    "pass_rate": "10.6%",
+    "gate2_block_rate": "2.1%",
+    "gate2_samples": [
+      "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar",
+      "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為必要公用、美國水務相關動態：「Is American Water Works (AWK) Outperforming Other Utiliti...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?...（財報、水資源產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Hot water, delivered - Hamilton County Reporter（智慧水務、財報、水資源產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
