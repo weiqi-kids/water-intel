@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:56:41.850722Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "american_water-2026-12-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "American Water Works (AWK) Stock Could Be 38% Above Fair Value After Merger Approval - Yahoo Finance",
+      "companies": [
+        "american_water"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajNWT09LanBheDNJQzhNZ2ZFS0tSUlBOQ3lfVVZKZHY2VmlTR0UzaGd0N05oUWhjVmszUmV6RXBRckZaRV9vUzYwNzROMFN1WjBaYzF5UDhLdFJtbEVuYVQzX1A5RzFITTFEcEhKSDBmTUFRNVRlR1FfdDJpWnQ3YXJQOFZWYmpiVTlvUjM4amVlazFVU0hDUDJwdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "energy_recovery-2026-12-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Repairing 1262 smelting cells.. Aluminum’s “Al Tawila” energy recovery ahead of schedule - صوت الإمارات",
+      "companies": [
+        "energy_recovery"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "semiconductor_ultrapure_water",
+        "regulation"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOczNlNnN2Mk9lcGNoNkN1c2IyZ0EwbHBEUlhQcUtMb2MzOHMtLWhKUjB6eThHWkU2dnowVnBSOFF4RXlvVk9vV0ZKU296c014M052YmJTYnMzV2g0ZnlCRDJtenFQZ05BaUpwNXBycjFDNUh4QjJVTEY4dG1IUXJaM0Nvdm4xSnFPSWp5M0N0SDAteUR1R0JlVGoyM3pNX3BpaWpxcVd1U2liR3k1a2JMa1l6cWVtdndEMlZwcEVzc2ZQOGNPaWp4Tm9EclVENEJhRFF1NHB3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria - Zacks Investment Research",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDVBc2xSWnZfMTlVWi1qZ2t0T0NtRGs3SExxbHNfZG9LeHdsS01ubkE3TnR5ZzNzMFVZZG1LN2ZMcE1qUjVUbDNNR1FDR1V4bDJwQW12MWs5dGpRNVFtM041d0Nfc3NwbkdMeWVFa3hITWxTNEpKX0hwMkJrOUc4aVJ5dW9hMlNtQnFRdVhQNnJSeHJqLTdJMFAxNGYyNzNHaTZtQjV0M0ZGVG5mUHBRdmVYdXFEUEdLWE5kTHZyTQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "semiconductor_ultrapure_water": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "regulation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "energy_recovery",
+        "count": 1
+      },
+      {
+        "id": "american_water",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "semiconductor_ultrapure_water",
+        "count": 1
+      },
+      {
+        "id": "regulation",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 239,
+    "dup_title": 142,
+    "too_old": 77,
+    "gate1_blocked": 9,
+    "gate2_blocked": 1,
+    "passed": 10,
+    "pass_rate": "10.3%",
+    "gate2_block_rate": "1.0%",
+    "gate2_samples": [
+      "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為ERII、美國水務相關動態：「American Water Works (AWK) Stock Could Be 38% Above Fair ...」。主要關注主題為水資源產業通用、半導體超純水、法規，市場情緒中性。",
+    "signals": [
+      {
+        "text": "American Water Works (AWK) Stock Could Be 38% Above Fair Value After Merger A...（財報、水資源產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Repairing 1262 smelting cells.. Aluminum’s “Al Tawila” energy recovery ahead ...（半導體超純水、法規）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,12 @@
+{
+  "total_raw": 239,
+  "dup_title": 142,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 9,
+  "gate2_fail": 1,
+  "passed": 10,
+  "gate2_samples": [
+    "Veolia Environnement SA Market Cap – EURONEXT:VIE - TradingView"
+  ]
+}

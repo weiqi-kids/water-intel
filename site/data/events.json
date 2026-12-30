@@ -1,5 +1,65 @@
 [
   {
+    "id": "energy_recovery-2026-12-30-001",
+    "date": "2026-12-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "semiconductor_ultrapure_water",
+      "regulation"
+    ],
+    "impact": "neutral",
+    "title": "Repairing 1262 smelting cells.. Aluminum’s “Al Tawila” energy recovery ahead of schedule - صوت الإمارات",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOczNlNnN2Mk9lcGNoNkN1c2IyZ0EwbHBEUlhQcUtMb2MzOHMtLWhKUjB6eThHWkU2dnowVnBSOFF4RXlvVk9vV0ZKU296c014M052YmJTYnMzV2g0ZnlCRDJtenFQZ05BaUpwNXBycj",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOczNlNnN2Mk9lcGNoNkN1c2IyZ0EwbHBEUlhQcUtMb2MzOHMtLWhKUjB6eThHWkU2dnowVnBSOFF4RXlvVk9vV0ZKU296c014M052YmJTYnMzV2g0ZnlCRDJtenFQZ05BaUpwNXBycjFDNUh4QjJVTEY4dG1IUXJaM0Nvdm4xSnFPSWp5M0N0SDAteUR1R0JlVGoyM3pNX3BpaWpxcVd1U2liR3k1a2JMa1l6cWVtdndEMlZwcEVzc2ZQOGNPaWp4Tm9EclVENEJhRFF1NHB3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-30-002",
+    "date": "2026-12-30",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works (AWK) Stock Could Be 38% Above Fair Value After Merger Approval - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOajNWT09LanBheDNJQzhNZ2ZFS0tSUlBOQ3lfVVZKZHY2VmlTR0UzaGd0N05oUWhjVmszUmV6RXBRckZaRV9vUzYwNzROMFN1WjBaYzF5UDhLdFJtbEVuYVQzX1A5RzFITTFEcEhKSD",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajNWT09LanBheDNJQzhNZ2ZFS0tSUlBOQ3lfVVZKZHY2VmlTR0UzaGd0N05oUWhjVmszUmV6RXBRckZaRV9vUzYwNzROMFN1WjBaYzF5UDhLdFJtbEVuYVQzX1A5RzFITTFEcEhKSDBmTUFRNVRlR1FfdDJpWnQ3YXJQOFZWYmpiVTlvUjM4amVlazFVU0hDUDJwdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDVBc2xSWnZfMTlVWi1qZ2t0T0NtRGs3SExxbHNfZG9LeHdsS01ubkE3TnR5ZzNzMFVZZG1LN2ZMcE1qUjVUbDNNR1FDR1V4bDJwQW12MWs5dGpRNVFtM041d0Nfc3NwbkdMeWVFa3",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDVBc2xSWnZfMTlVWi1qZ2t0T0NtRGs3SExxbHNfZG9LeHdsS01ubkE3TnR5ZzNzMFVZZG1LN2ZMcE1qUjVUbDNNR1FDR1V4bDJwQW12MWs5dGpRNVFtM041d0Nfc3NwbkdMeWVFa3hITWxTNEpKX0hwMkJrOUc4aVJ5dW9hMlNtQnFRdVhQNnJSeHJqLTdJMFAxNGYyNzNHaTZtQjV0M0ZGVG5mUHBRdmVYdXFEUEdLWE5kTHZyTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [],
@@ -75,6 +135,126 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZvbW94Z0lPYTBwa1hDMEdsRjhUQ2VKYU5PQ0Y1b3VSaUVBREhWMlNjRzhjRjJkYVBvTGotQ1FVdGotbDBIMnlSb2FkajBnTThJUlNPcE1HYmZOcS1zdDJSZk9JcmRCWjVlMlc1UV9VS2lrT1FIMzUzeEhheWdpeDMyN2V6alVsRmNfSzZxYUhjUHB6b2hjMW1STTgtakZFOGtfa3hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-29-005",
+    "date": "2026-12-29",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities’ Peoples President Huwar Receives Shares - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0xZZWt6OTRsZnlfUHdGV0hoY3dBdGFYWUJOSEZzTzg4M1I4MkZUcG5yM09mV2FLb2x5VWs2X3pCemJoSkJwQjBIdExhX3FDVXFEOG5BVlBrZUZmTmxRRzhNcERKWG03dmxmaFdFX0",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0xZZWt6OTRsZnlfUHdGV0hoY3dBdGFYWUJOSEZzTzg4M1I4MkZUcG5yM09mV2FLb2x5VWs2X3pCemJoSkJwQjBIdExhX3FDVXFEOG5BVlBrZUZmTmxRRzhNcERKWG03dmxmaFdFX0tjWVU2REhSQjdNNndtbGhZV0hZdFdKMnF0VEk3WHJDTVEyMHVPbV9NbWNvRWNTMGR4SEoxU2J0eFowRWxwUUhvelJrMTJRUEJY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-29-006",
+    "date": "2026-12-29",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Executive Vice President Receives Shares - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSW9ERmFZQi1JQkx3eWNjaURwZnBWak9PX1pTLVpZb185SGlObk9TbG0tNGp6cVRLWkhMRFV2a3N5WlA0MFJMMjZuNTVfbGR1bk9xWUVLUVI1RGZYX3VPdC1NYUxsQ0NNeTdTN2xXdk",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSW9ERmFZQi1JQkx3eWNjaURwZnBWak9PX1pTLVpZb185SGlObk9TbG0tNGp6cVRLWkhMRFV2a3N5WlA0MFJMMjZuNTVfbGR1bk9xWUVLUVI1RGZYX3VPdC1NYUxsQ0NNeTdTN2xXdkJ2Xy1KWVp2SHRpbExjRkNhSVlrTmtONFN3TlVGbHozMjJMSGloVGZmUkhJTGM1Zzd6NUdwMEhobHFXdmxEWXRhS1hnaUI3b1Jf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-29-007",
+    "date": "2026-12-29",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities CEO Franklin Gets 56,935 Shares - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWxnY2lCdFVoTW80cGhTZERoU04zc21sMzdzVlEyN2wwemQzd0xKSWNTNjNjb2ZDSzEyNUJqNVB3OFppRjRnQkkyT0JQeWQwN3Y0Nm5CRXpKbk1LTVBRb09TWV9mS1ZrQUZBVDhZNU",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWxnY2lCdFVoTW80cGhTZERoU04zc21sMzdzVlEyN2wwemQzd0xKSWNTNjNjb2ZDSzEyNUJqNVB3OFppRjRnQkkyT0JQeWQwN3Y0Nm5CRXpKbk1LTVBRb09TWV9mS1ZrQUZBVDhZNUt4NE9hdzhwbmNpcTYwQUhyeTNUSTRYYWtaRF9ud1hsYlZkSG5NS1VKMVVPNjlkTHp5eGxBYnJwZGJ5OVVrcTllcFFjTldLcVA0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-29-008",
+    "date": "2026-12-29",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Company, Inc. (GEM) Statistics – EURONEXT:1AWK - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1loRHJjRHVhXy1FWUNhbC0tMlE1RDAwZjliNERCWDBlRkhtS1R5cEZTclo3TWtVNUxTWnRWeFQyXzlCZ2lVRWFVeW9tSzFsdFpNV3lWNW9udTZlUnoxLWNaNHFaTmNnb0VrZmRvSl",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1loRHJjRHVhXy1FWUNhbC0tMlE1RDAwZjliNERCWDBlRkhtS1R5cEZTclo3TWtVNUxTWnRWeFQyXzlCZ2lVRWFVeW9tSzFsdFpNV3lWNW9udTZlUnoxLWNaNHFaTmNnb0VrZmRvSlRRX3JNSThHNkZidHJteWZMbUV3MHhfRzZrX2Rv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-29-009",
+    "date": "2026-12-29",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Company, Inc. SEC Filing (Dec 31, 2025) - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2F2aVM4cVVjcUJXOUtsLWFwLUtMRmVEZGNaVnNoaFF0REFpVzZ0T2huNWVMb1hBYkYxLWsxNVlfdTFoM01GT0otRmc0czRTSWRETlhVanZsMzY1dzl3N2ZOT1JSOVNJX3B1b1FIMX",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2F2aVM4cVVjcUJXOUtsLWFwLUtMRmVEZGNaVnNoaFF0REFpVzZ0T2huNWVMb1hBYkYxLWsxNVlfdTFoM01GT0otRmc0czRTSWRETlhVanZsMzY1dzl3N2ZOT1JSOVNJX3B1b1FIMXg4UWtXQUZiODItQVNraGJ0YjJpTFZyMFZ3X3NNdjNzVVFUYi0xcUw5VUcxcGd1WW8ySmdDUmJRaTFNRm0yTVZTRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-29-010",
+    "date": "2026-12-29",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water Works Company, Inc. (AWK) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2xkMTB5WTZLdzVqYzFTZlZuV2szVkE3SVV0Tm9YbzVRNmxuTi0xS09BeWdfV0FmUDEycW55c1lxVkdka3ZNNEtsNmdOMUhZcHpWN0poODdsLU9Jbm84QzNXOU9ORjFyME4zMmJMYn",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2xkMTB5WTZLdzVqYzFTZlZuV2szVkE3SVV0Tm9YbzVRNmxuTi0xS09BeWdfV0FmUDEycW55c1lxVkdka3ZNNEtsNmdOMUhZcHpWN0poODdsLU9Jbm84QzNXOU9ORjFyME4zMmJMYnFsZ2FfNk9vbW1ZNms5UzV4dDRMYzlWbnpiRjhHVUlROFU?oc=5",
         "type": "rss"
       }
     ]
@@ -775,6 +955,27 @@
       {
         "name": "pentair",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnFIdFNVdVcyamQzejVWZEhZVnNFWUlGeExzSlZhQm1xZExaQUpqY202OUQ1eHhjRGloQk5BQ2tjbm5pMnNDVHAxYW1hT2phWXpwc3BqUEtvYmRhUjNmV3NIVldzWGswQU5LX1hNb2FNcVZFRjlUd3J1ckZOZVZIcVcxOW0yMFY0VEtDY0pkcnZrMURzMll0NA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kurita-2026-12-23-019",
+    "date": "2026-12-23",
+    "companies": [
+      "kurita"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kurita Water Industries (KWI) Q2 2027 Earnings Report - Results, Call & Slides - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1ETUo2RW9OcEJGcUg5eV9ybTBFeWRRNk5tOWRWV044QURpdlV4MDFHYWVXUVpwbUJGUmpmZlRLY1dXTW43QWNiSTA2TURMeUFKOXhYTm9wcVlOWVB3ZVdZYkRWMTV1MEFqelpsajZNcw",
+    "sources": [
+      {
+        "name": "kurita",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ETUo2RW9OcEJGcUg5eV9ybTBFeWRRNk5tOWRWV044QURpdlV4MDFHYWVXUVpwbUJGUmpmZlRLY1dXTW43QWNiSTA2TURMeUFKOXhYTm9wcVlOWVB3ZVdZYkRWMTV1MEFqelpsajZNcw?oc=5",
         "type": "rss"
       }
     ]
