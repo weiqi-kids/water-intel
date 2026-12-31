@@ -1,5 +1,102 @@
 [
   {
+    "id": "energy_recovery-2026-12-31-001",
+    "date": "2026-12-31",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "desalination",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery Does Not Deserve A Premium On Desalination Earnings Anymore - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxON2k3QVFBbkNYakZ3T0x4ZEo2akg3anBjOVdJX3N5bHlNb2dQeXdMQ1VpV2hENmxFN1dpS01xS0pxWk9JRHhPdDVFdEZxWERYaUZjbGZqRkFFMHFqWTR6SWFHeXROTjNoeV9oSDk2NF",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2k3QVFBbkNYakZ3T0x4ZEo2akg3anBjOVdJX3N5bHlNb2dQeXdMQ1VpV2hENmxFN1dpS01xS0pxWk9JRHhPdDVFdEZxWERYaUZjbGZqRkFFMHFqWTR6SWFHeXROTjNoeV9oSDk2NFh0ZEd4a1NqR0I4SWpGWkxsR0RLRzdBaktjS1dENnk3b1k4U3FZTzZLMVE5X2d6RXA4UDhPdjNodldya2RCa1laX0Z5TmFVV0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-002",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "A. O. Smith Corporation (3SM.DE) analyst ratings, estimates and forecasts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE50TnlUaS1EVVlhbDFLNFpubXBHcGI5V0tnWTk3My1kVzFSRnQyT08yVmYxRkY4UnZKMWRoR1M5dG5tT1M0QmRQSWtIOXRLN1JQUDhncEhKWndEekJBVVo3Ug?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50TnlUaS1EVVlhbDFLNFpubXBHcGI5V0tnWTk3My1kVzFSRnQyT08yVmYxRkY4UnZKMWRoR1M5dG5tT1M0QmRQSWtIOXRLN1JQUDhncEhKWndEekJBVVo3Ug?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-003",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Investing in energy and water utilities: What makes infrastructure bankable? - Consultancy-me.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlZpbERZZE1xRG9yWUFYdnV6VFYtbzIwSzMyUVNnb2x6NTFfV252SWl0Mm1HRWhuTndLMmJmdWNCc3kyMXhEdGxUMGJBXzRzb2ZGck9kbWNiWE1uazhtRTZ2RzZfWER1VnJudWpfZU",
+    "sources": [
+      {
+        "name": "google_news_water_utility",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlZpbERZZE1xRG9yWUFYdnV6VFYtbzIwSzMyUVNnb2x6NTFfV252SWl0Mm1HRWhuTndLMmJmdWNCc3kyMXhEdGxUMGJBXzRzb2ZGck9kbWNiWE1uazhtRTZ2RzZfWER1VnJudWpfZU5uOWhoVWNhY0NDak83dE5taHJPcHhPU09keEUtSjdUcGVoRVFoLVAtVHdMaHJ3LUFEeERDS2g3NndYQTZJZWxpVkhueEVqQ0HSAbwBQVVfeXFMUEYwRktIR2N4Rk85b3pyTVJWTUliYzV5NkUzLUVzZERGLW1BY0o2em1sOVJZcFJ2aGlrLUxkakZqSUlPQU9JTHM4a2Y4ZDM5OFJXa3hiN3JkLUljTkNlQjBXbWxNem9zbjlUbHJHdFpPTlp2Qkd1Y0ZJRlhpaDBTUkFGRUtVTHJRZUZMdTdDcHFrcGF1eFVQNkFNVk5CXzJXeTZ5NEhEWUFJeFhMazc4SlY0ZXloV3JfZ3hxcHU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-004",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "wastewater_treatment",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Global Water and Wastewater Treatment Market Trends, Growth - Spherical Insights",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxPVURveW81aGJSZTZWelZLX2E1OVpEUTdFVEtrWUhrNVpObTVmSU8tWFNoWGJsQ1ZyODd3Q1pGWGVVNDdBU3ZKVF9WblNEdUJNTjdvY1hZRTdweXktc1dKaFlsT1dyeTdkelNITEhkVF",
+    "sources": [
+      {
+        "name": "google_news_water_utility",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVURveW81aGJSZTZWelZLX2E1OVpEUTdFVEtrWUhrNVpObTVmSU8tWFNoWGJsQ1ZyODd3Q1pGWGVVNDdBU3ZKVF9WblNEdUJNTjdvY1hZRTdweXktc1dKaFlsT1dyeTdkelNITEhkVFRZZVFGV1MtSWZURVozdV9GcVRrVlhJSkNDSVFER2p4d08xbjN1VVFTOW9aaHl2c2RjSjhsZm0xWkZ6a2QzXzNNLXJ1YktJSVdSd0Z2V091QVdfNk4wRGhENGZnWTRxRXVjcE5rV2tqZl9iQ3BJd3kwVlNmWHVSeDV2c253VmVHa1R2SF9HU3VsajNKdnVmazdFOGYybWw1TmRfUFEtVkktX1FrMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-005",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "wastewater_treatment",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global Water and Wastewater Treatment Market Size, Share - Spherical Insights",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcU81REg0T0w0QWdxSlQtMGg2TXhZWFB6RnF0QnZqbFV6TkE4TnFpVnJDcHpfVnJTMG04aWRXemZpNWVOUnB6YVoySlVIRHdlOGZZSlp4U1VxX2lMMzJFUm5tdTZIWmlNMldJVHVqSG",
+    "sources": [
+      {
+        "name": "google_news_water_utility",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcU81REg0T0w0QWdxSlQtMGg2TXhZWFB6RnF0QnZqbFV6TkE4TnFpVnJDcHpfVnJTMG04aWRXemZpNWVOUnB6YVoySlVIRHdlOGZZSlp4U1VxX2lMMzJFUm5tdTZIWmlNMldJVHVqSGZhZktNXzQwRVJVVWdWdC1LcnkyVFFJb3JWMEJYQUI3UjVXeUJSTGNWTEk2U1VFRGNpV2xBaEJkemRtZkhULTdyU3pINUtnM01iS1QyVmtpWTBfNXNLQmhkeElHY29OWFBnLTNfS1lybExIM3BOR1FKS05vdjlyNzE2NEtTWk1QMUg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "energy_recovery-2026-12-30-001",
     "date": "2026-12-30",
     "companies": [
@@ -55,6 +152,105 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDVBc2xSWnZfMTlVWi1qZ2t0T0NtRGs3SExxbHNfZG9LeHdsS01ubkE3TnR5ZzNzMFVZZG1LN2ZMcE1qUjVUbDNNR1FDR1V4bDJwQW12MWs5dGpRNVFtM041d0Nfc3NwbkdMeWVFa3hITWxTNEpKX0hwMkJrOUc4aVJ5dW9hMlNtQnFRdVhQNnJSeHJqLTdJMFAxNGYyNzNHaTZtQjV0M0ZGVG5mUHBRdmVYdXFEUEdLWE5kTHZyTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery, Inc. Enters Into Fourth Amendment To Credit Agreement With JPMorgan Chase Bank, N.A - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1pmRkwxMzhwLWJkXy12ZFI4SG5LMEE5ejExbDVwZ2Mwekd1QXozQmlLdlY1S0s0NVp2anFiUDVmUk54VURZTXFZVW1GQXpKbURIeGpGY2R6WnhMWkVwOG8xUy1UaXdzQXB0NXpZRU",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1pmRkwxMzhwLWJkXy12ZFI4SG5LMEE5ejExbDVwZ2Mwekd1QXozQmlLdlY1S0s0NVp2anFiUDVmUk54VURZTXFZVW1GQXpKbURIeGpGY2R6WnhMWkVwOG8xUy1UaXdzQXB0NXpZRUROei1LMHd6djZZbmtVTUJCd3M5TDVwZFBqZ1otSWVfZVYyTFFqTjQxSXNNZURXVHh5aVkza1g5OE5jRUZ1QTdwNHZmeXRrTVVCZ2FFdEpSX3FNS2JSSURkZ1lqdTROQjQwM2VmbnY3cUdvZVluQ2N5S1BMN0Q?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-30-005",
+    "date": "2026-12-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "ERII amended its JPMorgan credit deal: covenant tests waived... - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXhveHY1bUNrSnJ2UXY2YVRBX09Dc21zU2R0QW9USjBxSUZvdHp3N3BacmZqRnVrcFZDUFQ2RXE1V3ktTDE3S1VLd2lBVjlwVFV3U0VnMm13alpLSHJ3Z3ZlZTVKNEhTY1NxQ1RVbF",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXhveHY1bUNrSnJ2UXY2YVRBX09Dc21zU2R0QW9USjBxSUZvdHp3N3BacmZqRnVrcFZDUFQ2RXE1V3ktTDE3S1VLd2lBVjlwVFV3U0VnMm13alpLSHJ3Z3ZlZTVKNEhTY1NxQ1RVbF9WZWVXMHluRk41SVZNOTMwU0h0YWdMWF9wSFFsWFZ4aVhfTEtMc3VydVh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-30-006",
+    "date": "2026-12-30",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Form 8K Energy Recovery Inc For: 30 December By Investing.com - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFRTNjNVbS1kcTlzcmU1LXNNcG5TRmFHcmV6bGg4V0ZoUkVMazI4ZnRFRk4zZmJwUUZjTlpjNWpwYm1RT0RuemNJRVhSNzQ4UmlqQzhJTFJNQlFLb2ZFaWk5RXpzMU16dU52Ung0WF",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFRTNjNVbS1kcTlzcmU1LXNNcG5TRmFHcmV6bGg4V0ZoUkVMazI4ZnRFRk4zZmJwUUZjTlpjNWpwYm1RT0RuemNJRVhSNzQ4UmlqQzhJTFJNQlFLb2ZFaWk5RXpzMU16dU52Ung0WFZhWl9CTHpSTjdrV0JXTnY0U1NvQTA2elJUdXVOdnl2Ynp3RmZzOHFDTWNxdnhxeERNVFc2U3dkNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "veolia-2026-12-30-007",
+    "date": "2026-12-30",
+    "companies": [
+      "veolia"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Veolia Environnement SA (VIEP.XD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNlBZWE5iT00xUElwNVo1WS1tU2pBMEdTcUJ6SlY5YUVMclBQTkFTSEpwQlpkQ2NGSzlmTXpxN1drLTZqdVgyanBWX2hGUWtlZ0w0SGl3?oc=5\" target=\"_blank\">Veolia Envi",
+    "sources": [
+      {
+        "name": "veolia",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNlBZWE5iT00xUElwNVo1WS1tU2pBMEdTcUJ6SlY5YUVMclBQTkFTSEpwQlpkQ2NGSzlmTXpxN1drLTZqdVgyanBWX2hGUWtlZ0w0SGl3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-008",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From well to tap, a look at MinnPost’s 2026 drinking water coverage - MinnPost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNXy1oM1dTdURtandXUVZfZVJHT0NkUTRPWHkzS1R2WDNFZTNsVEM5ZGFLbzhKM2lfQ3I4blZET2hPRlBtd1Z4bDhaYjR3VDZRSXN6ZUt0Mm1GUC1jbXFhdThHMEpYZTFWWjYwU1FBcH",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXy1oM1dTdURtandXUVZfZVJHT0NkUTRPWHkzS1R2WDNFZTNsVEM5ZGFLbzhKM2lfQ3I4blZET2hPRlBtd1Z4bDhaYjR3VDZRSXN6ZUt0Mm1GUC1jbXFhdThHMEpYZTFWWjYwU1FBcHZqODBfdXZaclhQZlhpZ2g5Y2JUOUJ3eGZRc2tjU1pFZk9wQzZRYjhqX0I0OUdJOE16anBSMkExNFM4X3VldWsxNEhjUi0?oc=5",
         "type": "rss"
       }
     ]
@@ -255,6 +451,24 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2xkMTB5WTZLdzVqYzFTZlZuV2szVkE3SVV0Tm9YbzVRNmxuTi0xS09BeWdfV0FmUDEycW55c1lxVkdka3ZNNEtsNmdOMUhZcHpWN0poODdsLU9Jbm84QzNXOU9ORjFyME4zMmJMYnFsZ2FfNk9vbW1ZNms5UzV4dDRMYzlWbnpiRjhHVUlROFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-29-011",
+    "date": "2026-12-29",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Energy recovery: Albert Fabrega's F1 TV Tech Talk demo | Crypto.com - Formula 1",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPX3hZQllsenBGQzZLMDNLRVpWRXBveWhJNFhLRU5fVllBelJ1T09BZ1c5Rkg1WWo5RmFQVTdMNXBxbTdyMzQzVFpYTWFRcDR0NmJzSUl0R0stRklNZ0RFRDJVTXBoSGJudUUzYlZvVl",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX3hZQllsenBGQzZLMDNLRVpWRXBveWhJNFhLRU5fVllBelJ1T09BZ1c5Rkg1WWo5RmFQVTdMNXBxbTdyMzQzVFpYTWFRcDR0NmJzSUl0R0stRklNZ0RFRDJVTXBoSGJudUUzYlZvVldiTHBfYi1TMUFWY0d1TVhBemJxRnFWZkZNOGNsUjlOZkpBMC1iVTdSdXJyTDA3bW1HbmtDdkJNdkp3cUViVThiX2NBbGVtaGhRa015NA?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 75,
+  "gate1_fail": 9,
+  "gate2_fail": 9,
+  "passed": 11,
+  "gate2_samples": [
+    "Ukraine’s $90.6bn energy recovery estimate predates 2026 strikes - IntelliNews",
+    "Energy Recovery Amends JPMorgan Credit Agreement, Pausing Key Covenant Tests Through June 2027 - Tra",
+    "Energy Recovery amends credit agreement with JPMorgan, adds KSA subsidiary as guarantor By Investing",
+    "Energy Recovery Amends Credit Agreement, Receives Covenant Relief - TipRanks",
+    "Energy Recovery Adds Saudi Subsidiary as Guarantor in Credit Pact Amendment - kalkine.com"
+  ]
+}
