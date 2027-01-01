@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:31:09.049958Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 179,
+    "dup_title": 100,
+    "too_old": 48,
+    "gate1_blocked": 0,
+    "gate2_blocked": 11,
+    "passed": 20,
+    "pass_rate": "25.3%",
+    "gate2_block_rate": "13.9%",
+    "gate2_samples": [
+      "Energy Recovery Amends JPMorgan Credit Agreement, Pausing Key Covenant Tests Through June 2027 - Tra",
+      "Ukraine’s $90.6bn energy recovery estimate predates 2026 strikes - IntelliNews",
+      "Energy Recovery Amends Credit Agreement, Receives Covenant Relief - TipRanks",
+      "Energy Recovery amends credit agreement with JPMorgan, adds KSA subsidiary as guarantor - Investing.",
+      "Veolia Environnement SA (VIEP.XD) balance sheet - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2027-01-01 無水資源產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

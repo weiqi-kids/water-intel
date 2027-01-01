@@ -1,0 +1,16 @@
+{
+  "total_raw": 179,
+  "dup_title": 100,
+  "no_date": 0,
+  "too_old": 48,
+  "gate1_fail": 0,
+  "gate2_fail": 11,
+  "passed": 20,
+  "gate2_samples": [
+    "Energy Recovery Amends JPMorgan Credit Agreement, Pausing Key Covenant Tests Through June 2027 - Tra",
+    "Ukraine’s $90.6bn energy recovery estimate predates 2026 strikes - IntelliNews",
+    "Energy Recovery Amends Credit Agreement, Receives Covenant Relief - TipRanks",
+    "Energy Recovery amends credit agreement with JPMorgan, adds KSA subsidiary as guarantor - Investing.",
+    "Veolia Environnement SA (VIEP.XD) balance sheet - Yahoo Finance Australia"
+  ]
+}
