@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:14:51.488179Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-02-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Better Dividend Stock for Retirees: Qualcomm vs. A. O. Smith - TIKR.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlUQ1FlMzRpUVRHNGI1YkdkQXNHUHpxdFllb2tGd1Q5WVdNaTc2b0x2RktzcEdiSE5pSFh4b1Nmanhmc3huRHNJM2NsUG1NVzBzUDJpd3M3ZDJjQUVQNzUxMEs1QWExN3VkTHFiWGlVYkw0WTV4MF95WEwyNTFKaUdIVHlHdXRMWWc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 240,
+    "dup_title": 142,
+    "too_old": 66,
+    "gate1_blocked": 8,
+    "gate2_blocked": 13,
+    "passed": 11,
+    "pass_rate": "11.2%",
+    "gate2_block_rate": "13.3%",
+    "gate2_samples": [
+      "Energy Recovery Amends JPMorgan Credit Agreement, Pausing Key Covenant Tests Through June 2027 - Tra",
+      "Ukraine’s $90.6bn energy recovery estimate predates 2026 strikes - IntelliNews",
+      "Energy Recovery Amends Credit Agreement, Receives Covenant Relief - TipRanks",
+      "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為財報相關動態：「Better Dividend Stock for Retirees: Qualcomm vs. A. O. Sm...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Better Dividend Stock for Retirees: Qualcomm vs. A. O. Smith - TIKR.com（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

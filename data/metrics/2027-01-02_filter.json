@@ -1,0 +1,16 @@
+{
+  "total_raw": 240,
+  "dup_title": 142,
+  "no_date": 0,
+  "too_old": 66,
+  "gate1_fail": 8,
+  "gate2_fail": 13,
+  "passed": 11,
+  "gate2_samples": [
+    "Energy Recovery Amends JPMorgan Credit Agreement, Pausing Key Covenant Tests Through June 2027 - Tra",
+    "Ukraine’s $90.6bn energy recovery estimate predates 2026 strikes - IntelliNews",
+    "Energy Recovery Amends Credit Agreement, Receives Covenant Relief - TipRanks",
+    "Veolia Environnement SA (VIE.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Veolia Environnement: Target Price Consensus and Analysts Recommendations | VIE | FR0000124141 - mar"
+  ]
+}

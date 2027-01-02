@@ -1,0 +1,148 @@
+{
+  "date": "2027-01-02",
+  "date_range": {
+    "start": "2026-12-27",
+    "end": "2027-01-02"
+  },
+  "generated_at": "2027-01-02T15:14:51.631611Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "american_water-2026-12-29-004",
+      "date": "2026-12-29",
+      "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year? - Yahoo Finance",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 8,
+      "last_week": 12,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": 0.19
+    },
+    "industry_general": {
+      "this_week": 9,
+      "last_week": 18,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.17
+    },
+    "semiconductor_ultrapure_water": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.0
+    },
+    "smart_water": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "regulation": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "desalination": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "guidance": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "capex": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "wastewater_treatment": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.25
+    }
+  },
+  "company_7d_summary": {
+    "essential": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "american_water": {
+      "event_count": 2,
+      "sentiment_avg": 0.5,
+      "rank": 2
+    },
+    "energy_recovery": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 60,
+        "last": 77,
+        "change_pct": -22.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-27",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 12,
+      "sentiment_avg": 0.17
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 8,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 29,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2027-01-01",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2027-01-02",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-27 ~ 2027-01-02）共 60 則事件，重點為「Is American Water Works (AWK) Outperforming Oth...」。美國水務表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "必要公用",
+        "reason": "廢水處理趨勢值得關注，可能影響供應鏈佈局。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

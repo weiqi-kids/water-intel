@@ -1,5 +1,104 @@
 [
   {
+    "id": "unknown-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Better Dividend Stock for Retirees: Qualcomm vs. A. O. Smith - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlUQ1FlMzRpUVRHNGI1YkdkQXNHUHpxdFllb2tGd1Q5WVdNaTc2b0x2RktzcEdiSE5pSFh4b1Nmanhmc3huRHNJM2NsUG1NVzBzUDJpd3M3ZDJjQUVQNzUxMEs1QWExN3VkTHFiWG",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlUQ1FlMzRpUVRHNGI1YkdkQXNHUHpxdFllb2tGd1Q5WVdNaTc2b0x2RktzcEdiSE5pSFh4b1Nmanhmc3huRHNJM2NsUG1NVzBzUDJpd3M3ZDJjQUVQNzUxMEs1QWExN3VkTHFiWGlVYkw0WTV4MF95WEwyNTFKaUdIVHlHdXRMWWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ao_smith-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [
+      "ao_smith"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "AOS: Amendment: SEC Form SCHEDULE 13D/A filed by A.O. Smith Corporation - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRDZoZjltaU5WdjVPV2F5R1c2OFBsRHZHQ3FJVktaN3ROOFFaVEdhUE51Ylpsamo5eklXOS0yeTZfYnp4MU1YMGRQQUp1R2FLVk1XY1FGWjJRcWxTMEdwcy1QZE1wQ3daTkpYMno2dX",
+    "sources": [
+      {
+        "name": "ao_smith",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRDZoZjltaU5WdjVPV2F5R1c2OFBsRHZHQ3FJVktaN3ROOFFaVEdhUE51Ylpsamo5eklXOS0yeTZfYnp4MU1YMGRQQUp1R2FLVk1XY1FGWjJRcWxTMEdwcy1QZE1wQ3daTkpYMno2dXRka2tfd2xSX2hIZkxXbmZkNXgxSXNPejlpQUVlWU9QeTlSRnpJa0h2RmdxaWpQVVJsTnpyWm50REc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities, Inc. (WTRG) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmYtVWpCWGtPS2VrMG9MOWM1ZU9IbFZBR1lPNTRHX21jMHpPNzFaOUxYbzhoZjd0aDVrOHNtUDUzVWVTRzFRTnVraFh0SkttTERtMHprSlQtV0tiN2U4ODR5bE43cFM5QzFjTjlJck",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmYtVWpCWGtPS2VrMG9MOWM1ZU9IbFZBR1lPNTRHX21jMHpPNzFaOUxYbzhoZjd0aDVrOHNtUDUzVWVTRzFRTnVraFh0SkttTERtMHprSlQtV0tiN2U4ODR5bE43cFM5QzFjTjlJckYxcE9Ra2JWRHVDbGdubTYyYnltWlQ5REJ0YndfbzRhZGdNdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Essential Utilities Inc (NYSE: WTRG) Dividend History, DPS & Yield - grafa.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xdnpqVnVGSlJyU2RDc3F3eENYUjFxNkVuYU0yV2tkMkFhU0EwT29YVU9kdDJZWFp4VVNwbklBQUhNZzdjRk50U21MaVpKVmpRT3M1VjFlU3VQXzNURHc?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xdnpqVnVGSlJyU2RDc3F3eENYUjFxNkVuYU0yV2tkMkFhU0EwT29YVU9kdDJZWFp4VVNwbklBQUhNZzdjRk50U21MaVpKVmpRT3M1VjFlU3VQXzNURHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "smart_water",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water and New Jersey American Water to Contribute Expertise at American Water Works Association New Jersey 2026 Annual Conference - WBOC TV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwJBVV95cUxQdGVHU2JTamIxekFNUXVUdHhWamEzOWxGM3NFMFl1T3duNFNMTWFTTUpYcTkzeVNtMzhDZE5XUkRJNDlUc3lqanZ1TXpzT1B5dnZkQzJOckZVaFRXM3VSTWNqa3I1aWQyUzFqUjVzNE",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdGVHU2JTamIxekFNUXVUdHhWamEzOWxGM3NFMFl1T3duNFNMTWFTTUpYcTkzeVNtMzhDZE5XUkRJNDlUc3lqanZ1TXpzT1B5dnZkQzJOckZVaFRXM3VSTWNqa3I1aWQyUzFqUjVzNEJfQlhnLS15blFyWmRMWnRSaWlMR1JQc0ZsVE9ZRURPZVRFczhFNlozZ3dtMGlCRVd1Z3hfb3pSQjIxdVVDa0hKLVhyejl5bGNXNWJsY09kRWNiRUh4RjdVa3FlZ3RKYmx1WEdJcDNZcWkwT080b2F1SjN5bnZPSzFLWmoxb2hLOFllbUhhZ1YxWVE4RHR2VFNqTzNsOUhrT3lEOFJ4UU5kRW1yRnpNMVpsUjlyV3Nlc1RNOTNrSnlQUFVRcWF3SVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "energy_recovery-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -495,6 +594,88 @@
     ]
   },
   {
+    "id": "energy_recovery-2026-12-31-026",
+    "date": "2026-12-31",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Energy Recovery amends credit agreement with JPMorgan, adds KSA subsidiary as guarantor - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTF1RmpIczdBQ3J2bk84ZWhjV2FMVldpWXpyRzU2aDBvR2J1QmhpS3M2ZW5nYVFoNWUxVWpGN3NwbGxBLWU3U0xXaUNfcV9PanJTclhmRU9XTE9pakZ4ckpSSEZwaXU2R1AyRGV6Q2",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTF1RmpIczdBQ3J2bk84ZWhjV2FMVldpWXpyRzU2aDBvR2J1QmhpS3M2ZW5nYVFoNWUxVWpGN3NwbGxBLWU3U0xXaUNfcV9PanJTclhmRU9XTE9pakZ4ckpSSEZwaXU2R1AyRGV6Q2VjU1Z2cHFQVElpYVNfOUZlQnNIRVdsV2xidlJRMVpBdVdTeWdaRDRJcEZWa0JIUXVNRXM1Mkp0VnRkTXhCQjlJandCanhNSHlRbUNGaEx4cGpVT1dINEFqMlhxRFlhb1hxY1F4eHRZQll1dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_recovery-2026-12-31-027",
+    "date": "2026-12-31",
+    "companies": [
+      "energy_recovery"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "HAL - HAL: Is Halliburton an Undervalued Energy Recovery Opportunity? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX0NHR0dYa1VzNUU3MzNZaXZJa0c2VWRxaURTMGp4SE93Tm4wNG5NeThjZnU5NndBdncxOUpCZTcxQ3BFZC1CZVIyLXY0Vkl6ckE0cW5zM2NUZ21yMFpWVktIclhRRzJzRVQtek1FMn",
+    "sources": [
+      {
+        "name": "energy_recovery",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX0NHR0dYa1VzNUU3MzNZaXZJa0c2VWRxaURTMGp4SE93Tm4wNG5NeThjZnU5NndBdncxOUpCZTcxQ3BFZC1CZVIyLXY0Vkl6ckE0cW5zM2NUZ21yMFpWVktIclhRRzJzRVQtek1FMnNiRXgwUDU3VnVEcFBMM3FWNHhoY2hZLUZsZV9CamhCQTFISHRhSENBa09zdTJLMF80cUxDaHo5Z0V3OWgzTGNNRHY1cmJTRmxycDN4eEZpRFVxenpwVXpwbDduakFGQTd2aDlWWEdDUjRSRGRq?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "essential-2026-12-31-028",
+    "date": "2026-12-31",
+    "companies": [
+      "essential"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission - Buffalo News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQajJLY1Z5clFwMzBkOGh0UjRYa3lYdEM3NTBuTnExNXBNUzFNd1BWLUxRbVdhakNTcjczOENpWU1ZOTdHdnlvVlJXMlkyLVJTQ1lXU3J2cTVzcEQwRENjbGFzSW1kb1RyQ1RXWlhwdl",
+    "sources": [
+      {
+        "name": "essential",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQajJLY1Z5clFwMzBkOGh0UjRYa3lYdEM3NTBuTnExNXBNUzFNd1BWLUxRbVdhakNTcjczOENpWU1ZOTdHdnlvVlJXMlkyLVJTQ1lXU3J2cTVzcEQwRENjbGFzSW1kb1RyQ1RXWlhwdlZXX1dCNmtwVlFTRDBMQm82QTg5V0RGXy1HRE9VTEx2YU15YThnTXV5NmVBNnJ3enNUUy1ab2w3SQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_water-2026-12-31-029",
+    "date": "2026-12-31",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Form 4 American Water Works Inc For: 31 December By Investing.com - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0FMVWRIVEFKeUp5X2J4Y2U2a0JNa0VZQW5wWFB0TVk5czV0bHNnYmdVSzJKOF82NWg5amw2Q1B4N3ZkMGxlSWdXTHpSU1RpZkFhdEhoSGtiYUVRWThZcWdlUmI5eFdKZ05SR0hvY3",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0FMVWRIVEFKeUp5X2J4Y2U2a0JNa0VZQW5wWFB0TVk5czV0bHNnYmdVSzJKOF82NWg5amw2Q1B4N3ZkMGxlSWdXTHpSU1RpZkFhdEhoSGtiYUVRWThZcWdlUmI5eFdKZ05SR0hvY3UtSEQxcldET1FibmZ2bHBiVVBETnhpT3NmYUJya0pfNDFRZDRsMnZMS3Z3MzdzcXRVLS1aaHZ1SUJxY2FU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "energy_recovery-2026-12-30-001",
     "date": "2026-12-30",
     "companies": [
@@ -872,6 +1053,27 @@
     ]
   },
   {
+    "id": "american_water-2026-12-29-012",
+    "date": "2026-12-29",
+    "companies": [
+      "american_water"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year? - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3g3TVdpUFNYODNZM2o5Q2hOUnlfWDVkX3p2ZjI4dTZ6U20yRjBvY0JFNEhXQjM1Vk9QMG41dnhVMFdBazdqbUN6aEtBeGc1b01oQnUtS2dhT1ZKcjRzSlJQVVFPYm1WNjFXMlBMX0",
+    "sources": [
+      {
+        "name": "american_water",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3g3TVdpUFNYODNZM2o5Q2hOUnlfWDVkX3p2ZjI4dTZ6U20yRjBvY0JFNEhXQjM1Vk9QMG41dnhVMFdBazdqbUN6aEtBeGc1b01oQnUtS2dhT1ZKcjRzSlJQVVFPYm1WNjFXMlBMX0xuWmx0WklvRERIOG5tM1VMM0lfSFprSG9tenZSQVNRdjBMXzJEbEtEeWNsX1VSd3Z4LURzOUxCTHdobVNtZktZZFVrZFBVa2dsdVA4QmJkcG40WUlOS2hoSEFwSkZnSlNJdXpEZmJZbEVwRkYxN0k4ckg0N3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "essential-2026-12-28-001",
     "date": "2026-12-28",
     "companies": [
@@ -964,6 +1166,25 @@
       {
         "name": "american_water",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0cwQS1mZTByRjJKWVBKWU1TZ194Q0x2NmwtVHZva25NR1lGWnJsTm9zbTNwTHA3b29FdnVNQVhORU5WQzRsVXh5SExMeVVxVVpfYUNfNFoxSDVfZUUxSFFUc2FoWExwRXdEc3Y3aGpDdGZBVmFyT2N6cUVza19oTDBVc0JtX3lveU1DMXZZbW5sS0hiMTV5UlU5T0RTTHBobFU2TFBBZDVCYWp2aGpmUkVfOEdxbUp6Um9qZndCcGZUODJvaU1SSFcyUlRTcnJ3NlZPcFUxbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-003",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American States Water Company - yespress.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNblVxY0VBNDBYR0x0S1Mxb25LT3ptT0lVUHloZUpoM2hHTG1qc3RENGhHYkMwYkQzZUgxVWkzR1dzR1RWa1FDdE56dzkzNVlmSXItMHVyNlVVRURFbXdYMTVjTmNIVE9LLTZZaGI0Z0",
+    "sources": [
+      {
+        "name": "google_news_water_utility",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblVxY0VBNDBYR0x0S1Mxb25LT3ptT0lVUHloZUpoM2hHTG1qc3RENGhHYkMwYkQzZUgxVWkzR1dzR1RWa1FDdE56dzkzNVlmSXItMHVyNlVVRURFbXdYMTVjTmNIVE9LLTZZaGI0Z0lNYVNlTmZucTdqTjZZX3Q4d0dUaUJGU0lwcWd4YzI5OA?oc=5",
         "type": "rss"
       }
     ]
